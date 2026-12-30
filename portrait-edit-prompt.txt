@@ -1,0 +1,6 @@
+Generated with the built-in image_gen tool. Original image preserved.
+
+First edit: Apply a restrained Spacefarer pink/purple photographic duotone: deep plum shadows (#341342), violet midtones (#9b57c3), soft pale pink highlights (#f3bee6). Preserve identity, expression, facial geometry, hair, beard, pose and clothing.
+
+Final edit prompt:
+Precise localized edit. Image 1 is the edit target: the pink/purple tinted portrait of Jake. Image 2 is the exact official Spacefarer logo to put on his shirt. Replace ONLY the existing pale lotus/wellness motif on the shirt above the chest pocket (viewer right, lower right of the portrait) with the official Spacefarer UFO mascot and the word Spacefarer. from image 2. The embroidered logo should be small, tasteful, clean and readable, about the same overall width as the motif it replaces, fitted naturally to the fabric perspective and folds. Use a pale pink/lilac embroidery treatment with fine plum outlines, still clearly matching the supplied UFO and exact Spacefarer. lettering. Remove the old lotus motif entirely. Preserve everything else: identity, expression, hair, beard, face shape, pose, framing, shirt, pink/purple color tint and backdrop. No other edits. No extra text or emblems. Full same portrait composition and aspect ratio.
