@@ -16,7 +16,7 @@ concurrency:
 
 jobs:
   build:
-    runs-on: [self-hosted, Windows, X64]
+    runs-on: self-hosted
     steps:
       - name: Check out website
         uses: actions/checkout@v6
@@ -31,7 +31,7 @@ jobs:
           path: _site
   deploy:
     needs: build
-    runs-on: [self-hosted, Windows, X64]
+    runs-on: self-hosted
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
