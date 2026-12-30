@@ -29,3 +29,4 @@ retry_project_images.py
 .env.*
 !.env.example
 publication-status.json
+audit-results/

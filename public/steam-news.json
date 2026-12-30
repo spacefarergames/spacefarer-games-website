@@ -1,0 +1,1708 @@
+{
+  "fetched_at": "2026-12-30T22:46:54.348241+00:00",
+  "games": {
+    "4440400": {
+      "title": "Nocto and the Ray of Light",
+      "path": "/lotzo/",
+      "checked_at": "2026-12-30T22:46:53.269436+00:00",
+      "items": [
+        {
+          "gid": "1847286114044494",
+          "title": "Nocto And The Ray Of Light - Version 1.2.1",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847286114044494",
+          "contents": "Version 1.2.1 Patch This is a quality update for the game that improves core gameplay aspects and presentation of the game. It also fixes bugs that were found thanks to user feedback. Added gliding after walking off ledges. Fixed stale jump input after starting a glide. Stabilised glide banking during pause and turns. Fixed underground pickups collecting automatically. Smoothed pickup bobbing and stopped physics interfering with homing. Pull-back glide braking with steering for tighter turns. Consistent hover behaviour between glide modes. Fixed camera shake drift and trigger-volume collisions. Fixed skipped input actions during state transitions. Fixed container audio, drop-point, and countdown errors. Fixed the Checkpoint popup using the non-standard font. Fixed the Essence popup using the non-standard font. ",
+          "date": 1793012397,
+          "tags": [
+            "patchnotes"
+          ],
+          "feedlabel": "Community Announcements"
+        },
+        {
+          "gid": "1846018067934823",
+          "title": "Nocto And The Ray Of Light — Version 1.2.0",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1846018067934823",
+          "contents": "Version 1.2.0 UpdateNocto’s latest update adds a map, more save slots, new tutorials and feedback, and improvements to movement, co-op, and the main menu. It also fixes several issues that could interrupt play.New featuresMap: Open the map with Tab or the Select button. It now shows portals and Essence markers.Three save slots: Choose from three slots instead of one, with a preview of your in-game position and progress.First level tutorial: Learn the spring jump and other movement techniques.Checkpoint and Essence popups: Get an on-screen notification when you reach a checkpoint or collect Essence, along with how much Essence remains in the level. Updated controls rebinding: Rebind the map key (M) and right-stick click. Quit confirmation: Confirm before exiting from gameplay or the main menu. Gameplay improvementsImproved co-op and Bea’s moves, animations, and abilities.Slightly improved Nocto’s spin and glide elevation to help reach higher platforms. Added a fly-in animation for Nocto and Bea when the main menu starts. FixesFixed air-spin target-centering lockups: if a moving or obstructed target prevents Nocto from reaching the centering point, the pull now times out after 0.45 s...",
+          "date": 1791584245,
+          "tags": null,
+          "feedlabel": "Community Announcements"
+        },
+        {
+          "gid": "1844751498223834",
+          "title": "Nocto And The Ray Of Light - Update 1.1.4",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1844751498223834",
+          "contents": "Fixed minor bugs Fixed minor translation issues. ",
+          "date": 1790326482,
+          "tags": [
+            "patchnotes"
+          ],
+          "feedlabel": "Community Announcements"
+        },
+        {
+          "gid": "1842846814452836",
+          "title": "Nocto and The Ray of Light — Update 1.1.2",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1842846814452836",
+          "contents": "Nocto and The Ray of Light — Update 1.1.2Update 1.1.2 brings collectible improvements, performance optimisations, and several important gameplay fixes.Portal Fixes- Fixed repeatedly re-entering the Foggy Swamp portal immediately after returning to Nocto's Hollow.- Portal exits now require the player to leave and deliberately re-enter before activating again.- Improved portal arrival positioning so players spawn outside the portal trigger.- Fixed returning from Foggy Swamp placing the player on the wrong side of the Nocto's Hollow portal.- Added a safe fallback position when a portal exit area is obstructed.Collectible and HUD Fixes- Fixed Essence and Relics occasionally being collected more than once.- Improved collectible collider handling after pickup.- Fixed Relics repeatedly starting their homing behaviour.- Improved Relic homing timing and stability.- Improved Essence and Relic counters when game or save data is temporarily unavailable.- Improved HUD Relic initialization during slower scene loading.Additional Polish- Improved the reliability of collectible pickup feedback.- Reduced avoidable runtime work from HUD effects.- Added additional safeguards around scene transitions a...",
+          "date": 1788779252,
+          "tags": [
+            "patchnotes"
+          ],
+          "feedlabel": "Community Announcements"
+        },
+        {
+          "gid": "1842212951314245",
+          "title": "Nocto and The Ray of Light – Update 1.1.1",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1842212951314245",
+          "contents": "This update for NOCTO AND THE RAY OF LIGHT fixes the following reported issues- Achievements would not unlock properly in certain conditions and not push to the Steam Client. The spacing of totals in the Guidebook would incorrectly cover the icon for the Relic / Essence icons. Fixed other minor issues with the Guidebook. ",
+          "date": 1788283260,
+          "tags": [
+            "patchnotes"
+          ],
+          "feedlabel": "Community Announcements"
+        },
+        {
+          "gid": "1842212951303752",
+          "title": "Nocto and The Ray of Light – Update 1.1.0",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1842212951303752",
+          "contents": "Nocto and The Ray of Light – Update 1.1.0 This update brings a major round of quality-of-life improvements, journal fixes, menu polish, control improvements, safer level transitions, and Windows build refinements. Journal and Level Progress Rebuilt the journal’s level-total system for much more reliable progression tracking. Levels that have not yet been entered now correctly display progress such as 0 / 300 instead of hiding their totals. Fixed active-level journal progress sometimes displaying 0 collected or failing to persist. Fixed collected values occasionally being replaced by temporary zero values during level loading. Fixed the amount collected so far incorrectly becoming the level’s maximum total and falsely showing 100% completion. Level maximums now remain based on the full original level contents rather than the objects currently remaining. Journal progress now updates live while playing and while the game is paused. Progress can no longer move backwards because of a delayed scene scan or save-state restoration. Improved tracking for Relics, Essences, Containers, defeated enemies, and Snappies. Relics stored inside Containers are no longer counted twice. Large levels wi...",
+          "date": 1787934623,
+          "tags": null,
+          "feedlabel": "Community Announcements"
+        }
+      ]
+    },
+    "3711610": {
+      "title": "Bunnimon",
+      "path": "/parallax-home/",
+      "checked_at": "2026-12-30T22:46:53.289942+00:00",
+      "items": [
+        {
+          "gid": "1842212951301609",
+          "title": "1.0.1 Patch",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1842212951301609",
+          "contents": "Bunnimon 1.0.1 Patch Hi all! We hope you are enjoying BUNNIMON since it's release so far, and we are happy to release the first patch for the game which addresses several issues reported by players and makes some welcome changes and overhauls many systems in the game. As you are aware, Chapters 2 + 3 are still being worked on, due for release in October 2026, so much more is to come in BUNNIMON. Here's a list of the new changes and fixes (it's extensive!) -Resolution dropdowns no longer are unreadable when selecting 1080p. -CDs work immediately on contact and support the E/interact action. -Unstuck/respawn clears fall-damage and platform state before teleporting. -Player model fades when camera obstruction forces an extreme close-up. -Jump now mantles a valid ledge; mantling temporarily bypasses collision seams to prevent getting stuck. -Displays “Checkpoint” after touching the CDs or pressing E/interact nearby. -Fixed the Memories UI lockup. -Unified conflicting save-key formats and added automatic migration for existing saves. -Fixed writes made before initial save loading being lost. -Added atomic save writes and backup recovery. -Normalized incomplete/older save-slot data. -Pro...",
+          "date": 1787875785,
+          "tags": [
+            "patchnotes"
+          ],
+          "feedlabel": "Community Announcements"
+        },
+        {
+          "gid": "1840944183776637",
+          "title": "Bunnimon (Azure's Chapter) Now released!",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1840944183776637",
+          "contents": "The first chapter of Bunnimon is now here! And coming October 2026, Chapters 'Verdant' and 'Morro' will be coming too!We hope you enjoy Bunnimon and can't wait for you to explore it's world!",
+          "date": 1786624978,
+          "tags": null,
+          "feedlabel": "Community Announcements"
+        },
+        {
+          "gid": "1835871199302076",
+          "title": "Bunnimon Demo (Final Version) Released",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1835871199302076",
+          "contents": "Today we’re unleashing the final, polished, production‑ready demo of Bunnimon, built from the same codebase that powers the full release. The definitive first step into the world of glowing eyes, shifting shadows, and deceptively adorable danger.What’s New in the Final DemoFully upgraded visuals with cinematic lighting and atmospheric depthRefined controls & movement for smooth, responsive explorationOptimised performance across the entire demo scenesFinal UI experience including customisable controls and adaptable prompts🐰 Why This MattersThis demo represents the final version of the game — the tone, the pacing, the atmosphere, the mechanics. If you want a taste of what’s coming at launch, this is it. (minus the VR headset experience, that will be in a day one patch)Play the demo now and wishlist Bunnimon to join the world of Pocket.",
+          "date": 1781733289,
+          "tags": null,
+          "feedlabel": "Community Announcements"
+        },
+        {
+          "gid": "1835871199301834",
+          "title": "Full Release Coming October 2026",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1835871199301834",
+          "contents": "Hey everyone! We’ve got a big update to share.After a lot of discussion, testing, and feedback, we’ve made the decision to move the release of BUNNIMON to Halloween 2026. We know delays are never fun, but this one is for the right reasons.We want Bunnimon to launch as the best, most polished, most fun version of itself — with smoother gameplay, tighter mechanics, better emotions, and more personality in every creature and environment. Hitting that standard required more time than originally planned.Here’s what the extra development time is going into:Improving gameplay feel and responsivenessExpanding content and explorationEnhancing visuals, lighting, and atmosphereRefining combat, puzzles, and creature behaviourEnsuring performance and stability across systems including Steam Deck.We’re incredibly grateful for your patience and support. The game is shaping up beautifully, and we can’t wait to show you more of the final game as we get closer to Halloween.Thanks for being part of this journey with us. We will be launching the Gold Master version of the Demo Shortly which includes a preview of Azure's Chapter and the starting area of the game. So please do check that out. 🎃",
+          "date": 1781726652,
+          "tags": null,
+          "feedlabel": "Community Announcements"
+        },
+        {
+          "gid": "1825093633197724",
+          "title": "Demo 0.5 Update!",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1825093633197724",
+          "contents": "Bunnimon is drawing closer to our end-goal!There's still much to be done, but here's the latest update for the DEMO VERSION:### 🐛 CRITICAL BUG FIXES#### Crash Prevention- **Fixed star collection crash** - Star collection no longer crashes when collecting stars at array boundaries- **Fixed coin counter crash** - UI no longer crashes if secondary coin counter is missing- **Fixed infinite coroutine memory leak** - Dialog timer now properly stops on scene change, eliminating memory leak over extended play#### Stability Improvements- **Enhanced star detection** - Stars now properly validate before collection attempts- **Improved save system** - Centralized save key management prevents data corruption- **Better camera stability** - Camera vectors now properly validated to prevent jitter and freezing- **Safer collectable spawning** - Collectibles no longer crash on spawn if parent missing### 🔧 GAMEPLAY IMPROVEMENTS#### Save System Refactoring- **Unified save key generation** - Consistent save key formatting across all systems- **Cleaner code** - Reduced 25+ hardcoded strings to centralized configuration- **Better maintainability** - Adding new save data now takes seconds instead of minute...",
+          "date": 1771942010,
+          "tags": null,
+          "feedlabel": "Community Announcements"
+        },
+        {
+          "gid": "1805431065327405",
+          "title": "Demo Now out!",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1805431065327405",
+          "contents": "Demo Release!We are excited to launch the Demo Version of the upcoming adventure, BUNNIMON.This demo version will allow you to experience what is coming later in the full version of the game. Tasked with helping Azure escape from the confines of the Pocket Prison, you'll need to use your wits, combined with a unique storytelling perspective to help her escape.There is so much more coming in the full version of BUNNIMON that is currently under development, due for release at a later date. Want to help shape the game in the future? Leave us your feedback on the Community Hub, and we will take it into account.Until then, we hope you enjoy this Demo and we look forward to continuing the story soon!",
+          "date": 1752734086,
+          "tags": null,
+          "feedlabel": "Community Announcements"
+        }
+      ]
+    },
+    "3241020": {
+      "title": "Georgie-Yolkie Enhanced",
+      "path": "/parallax-home-2/",
+      "checked_at": "2026-12-30T22:46:53.244437+00:00",
+      "items": [
+        {
+          "gid": "1838407329259181",
+          "title": "GEORGIE-YOLKIE ENHANCED 2.4 JULY 2026 PATCH",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1838407329259181",
+          "contents": "GEORGIE-YOLKIE — The 2.4 July Update Is Here! After many months of additional development, delays, testing, and deep optimization, the 2.4 July Update for GEORGIE-YOLKIE has finally arrived. This is one of the largest—and most important—updates we have ever released. Update 2.4 introduces a substantial engine-level upgrade alongside extensive bug fixes, system refactoring, performance improvements, and graphical enhancements. Long-standing regressions, visual-fidelity problems, upscaling issues, and other technical gremlins have been addressed throughout the game. With GEORGIE-YOLKIE heading toward its Nintendo Switch 2 release, we have worked tirelessly to bring performance remarkably close to the original vanilla release—while preserving the improvements and expanded features introduced over the years. The interface has also received another round of polish. New input-specific prompts now change dynamically depending on whether you are playing with a controller or keyboard and mouse, making the experience clearer and more seamless across every supported control method. Update 2.4 closely reflects the upcoming retail release on Nintendo Switch 2, bringing the PC and Nintendo Switc...",
+          "date": 1784286290,
+          "tags": [
+            "patchnotes"
+          ],
+          "feedlabel": "Community Announcements"
+        },
+        {
+          "gid": "1834602721186156",
+          "title": "GEORGIE-YOLKIE ENHANCED - PATCH 2.3.2",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1834602721186156",
+          "contents": "This patch adds in-game control re-mapping and many other performance and optimisation improvements. You can now change the view and change the default controls and key bindings during gameplay and in the main menus of the game. Fixed Armo not being able to be interacted with in Armo's Arcade Fixed Yolkie duplication bug that could occur when using Yolkie Homing Fixed Yolkie's scaling issue when using Homing (was too small before) Significantly improved performance across the whole game. Under multiple scenarios the game was 'hard capping' at 30fps instead of trying to reach 60fps due to engine restraints. This has now been resolved. Fixed blurry visuals that could be caused with incorrect upscaling / downscaling ratios. Fixed culling on Isle 'O' Rats background billboard in Home Turfs. Fixed the PreBoot scene display so it properly fills the screen without black bars. Fixed the Yolkie render texture not appearing correctly in compiled builds. Fixed an issue where ray tracing could fail to turn on or save properly. Improved frame pacing to help gameplay feel smoother and closer to a consistent 60 FPS. Reduced UI stutter by cutting down unnecessary background UI updates. Improved co...",
+          "date": 1780529900,
+          "tags": [
+            "patchnotes"
+          ],
+          "feedlabel": "Community Announcements"
+        },
+        {
+          "gid": "1833968530900612",
+          "title": "GEORGIE-YOLKIE ENHANCED - PATCH 2.3.1",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1833968530900612",
+          "contents": "This patch focuses on smoother gameplay, performance, fewer softlocks, and improved stability on PC and Steam Deck. We've made changes to make the game much smoother and performant on Steam Deck, and fixes some other bugs and makes fixes to game logic. Gameplay Improved movement on stairs and slopes at Rattie’s Lair in Home Turfs. Fixed total coin buffer-overrun counting so collected coins are calculated correctly across levels. Added safer level and save data handling to reduce edge-case crashes. Fixed several scene transition softlocks that could leave the player stuck. Improved recovery for fades, portals, demo videos, respawns, restarts, level exits, arcade returns, and game-over transitions. Fixed interaction and trigger edge cases that could cause events to misbehave. Fixed cases where player control could remain disabled after failed transitions. Performance & Stability Added Steam Deck-specific performance tuning for smoother 60 FPS frame pacing without reducing graphics quality. Reduced repeated component lookups, material allocations, forced cleanup, and unnecessary per-frame work. Reduced CPU and memory spikes from background cleanup systems. Improved texture streaming a...",
+          "date": 1780409323,
+          "tags": null,
+          "feedlabel": "Community Announcements"
+        },
+        {
+          "gid": "1833968530898100",
+          "title": "GEORGIE-YOLKIE ENHANCED - UPDATE 2.3.0",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1833968530898100",
+          "contents": "We've completely overhauled Georgie-Yolkie's feel, performance, and overall quality and fixed a ton of bugs to make the game smoother and more enjoyable for everyone. Here's what's new: ### 🐛 **Bug Fixes & Stability** ### Character & Model Fixes - **Updated Georgie's model and textures** - Restored Georgie's stripes that were lost during the Enhanced Update transition from legacy to new model ### Level-Specific Fixes #### 🍭 Sweety's Spaces - **Fixed gravity issues** - Corrected gravity behavior to work as intended - **Fixed Jobs system softlocks** - Resolved regression that could prevent progression and cause softlocks when completing Sweety's Spaces #### 🏔️ Magey's Mountain - **Fixed dialog trigger bug** - Resolved regression where speaking with NPCs would not trigger dialog (caused by world scaling differences in AI system) - **Fixed NPC facing direction** - NPCs and Boss now correctly turn to face Georgie when interacting (regression fix) #### 🌲 Teeny Weeny's Woods - **Fixed movement abilities** - Georgie and Yolkie can now run and fly properly in this level ### General Fixes - **Fixed camera control slider** - Corrected initial slider amount for camera control - **Fixed Split-U...",
+          "date": 1780330846,
+          "tags": [
+            "patchnotes"
+          ],
+          "feedlabel": "Community Announcements"
+        },
+        {
+          "gid": "1825093633197441",
+          "title": "GEORGIE-YOLKIE ENHANCED - Update 2.2.0",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1825093633197441",
+          "contents": "⚡ WHAT'S CHANGED We've completely overhauled the game's performance and stability. Everything runs *60-70% faster*, loads *twice as quick*, and is *rock solid stable*. 🎮 You'll Actually Notice These: ✅ **No More Stuttering** — Gameplay is now buttery smooth at 60fps ✅ **Fast Loading** — Scenes load in 1-2 seconds (used to be 2-3s) ✅ **Relic Collection Instant** — No more freezes when grabbing relics ✅ **More Enemies = No Lag** — 50+ enemies on screen without slowdown ✅ **Camera Actually Works** — Responds instantly, moves smoothly ✅ **Saves Don't Corrupt** — Safe, fast, reliable saves every time ⚙️ What We Fixed Behind the Scenes: - Removed the garbage collection freeze during scene loads - Optimized physics engine (98% fewer unnecessary calculations) - Added smart caching system (pre-loads relics, no stalls) - Fixed camera input bug (works perfect now) - Made saves thread-safe (zero data loss risk) - Optimized collision detection (25% faster math) - Added 12+ safety checks (can't crash from missing components) - Built new pooling system (less memory thrashing) - Fixed event subscription cleanup in lifecycle methods (prevents memory leaks) 🛡️ Stability Improvements - Fixed all know...",
+          "date": 1771936820,
+          "tags": [
+            "patchnotes"
+          ],
+          "feedlabel": "Community Announcements"
+        },
+        {
+          "gid": "1819386365125987",
+          "title": "Georgie-Yolkie Enhanced - Update 2.1.1",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1819386365125987",
+          "contents": "We've now resolved issues with the new 2.1 update, with revison 1 fixing issues identified during the holiday period now resolved. It is now fully rolling out to all players without any potential softlocks or game progression bugs occuring. https://store.steampowered.com/news/app/3241020/view/538873641933210624",
+          "date": 1767715128,
+          "tags": [
+            "patchnotes"
+          ],
+          "feedlabel": "Community Announcements"
+        },
+        {
+          "gid": "1819386365110180",
+          "title": "Patch Regression Notice",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1819386365110180",
+          "contents": "Due to some issues relating to the Steamworks SDK, the recent 2.1 update has been reversed to 2.0.7 due to issues relating to cutscenes that could cause soft locks preventing further progression. Due to the wind down during holiday period, we will work to fix the update in a future patch. This does mean that other changes and improvements made will temporarily be reversed until those said regressions are made. However, the 2.1 patch has moved to the Ounce / Beta branch instead and we will stage the rollout of the new engine upgrade in the new year.",
+          "date": 1766822504,
+          "tags": [
+            "patchnotes"
+          ],
+          "feedlabel": "Community Announcements"
+        },
+        {
+          "gid": "1819386365090752",
+          "title": "Georgie‑Yolkie Enhanced – Update 2.1.0",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1819386365090752",
+          "contents": "Georgie‑Yolkie Enhanced – Update 2.1.0 🎉We’ve been hard at work making Georgie’s adventure smoother, faster, and more fun than ever. This update brings major improvements to performance, visuals, and gameplay polish. Here’s what’s new:⚙️ Core ImprovementsUpgraded to a new engine version for better stability and future features.Complete code refactor: streamlined systems, squashed bugs, and boosted performance.Improved memory usage and management, reducing hiccups and crashes.Significantly improved multi‑threading for level rendering and raycasting, delivering smoother performance across all scenarios.🎮 Gameplay EnhancementsCoins now automatically home to Georgie, making collection more satisfying.Yolkie joins as a visible companion! Instead of hiding in the backpack, Yolkie now follows Georgie and helps collect coins when nearby.New SFX for Yellow Coinz adds extra sparkle to your treasure hunts.Yolkie’s homing animation fixed – he now flaps his wings instead of spinning.📷 Camera & UI PolishCamera improvements:Automatically focuses behind Georgie after orbit inactivity.Aligns with Georgie’s look direction, reducing the need for manual adjustments.Much smoother motion and interpolati...",
+          "date": 1766079042,
+          "tags": null,
+          "feedlabel": "Community Announcements"
+        },
+        {
+          "gid": "1809869179991882",
+          "title": "2.0.7 Patch",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1809869179991882",
+          "contents": "This patch fixes some issues where level geometry and objects would be improperly culled, obscuring the game view at times. This was more evident in the Crocky's Cauldron world and when the camera was pointed at certain angles. This patch also fixes some other minor bugs.",
+          "date": 1756881226,
+          "tags": [
+            "patchnotes"
+          ],
+          "feedlabel": "Community Announcements"
+        },
+        {
+          "gid": "1809235871657407",
+          "title": "2.0.6 Patch",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1809235871657407",
+          "contents": "2.0.6 Patch Fixed bug when switching to slow for dialogue speed that stops the text appearing / needing to press or click to display it. Increased speed of PhysX runtime performance, including more performant entities Fixed enemy navigation / jittering bugs Fixed minor input delays under heavy CPU load. Fixed minor skinning inaccuracy issues for Georgie's model, especially evident on Medium - Low settings. His tail will no longer stretch or clip when animating. World fencing is now more performant than before, with little impact on accuracy. Diagnostics data is now collected automatically and sent to Spacefarer Games to help diagnose performance issues, bugs and crashes. See our privacy policy for information collected. ",
+          "date": 1756574337,
+          "tags": [
+            "patchnotes"
+          ],
+          "feedlabel": "Community Announcements"
+        },
+        {
+          "gid": "1808061939468748",
+          "title": "2.0.5 Patch",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1808061939468748",
+          "contents": "This patch makes fundemental changes to the way in which model LODs are rendered, making major performance gains especially in the larger areas of the game. With this, we've upgraded the game engine. Save games and other settings are not affected by this update. We've also fixed some UI bugs, especially for when some elements would stay on screen when grabbing pickups. It has also been brought to our attention that security mitigations in Windows 11 can sigficantly alter performance in GEORGIE-YOLKIE ENHANCED. To turn off these features, please visit the Microsoft guide if this applies to you; https://support.microsoft.com/en-gb/windows/options-to-optimize-gaming-performance-in-windows-11-a255f612-2949-4373-a566-ff6f3f474613 We have tested this ourselves on production machines and we've noticed up to a 40% difference in framerates which is major. Let's hope Microsoft addresses this in 25H2. -Upgraded Engine version to 6.2 -Optimized Mesh LOD levels, further improving performance -Fixed bug where some UI elements would stay on screen (e.g when picking up a game cart)",
+          "date": 1755521189,
+          "tags": [
+            "patchnotes"
+          ],
+          "feedlabel": "Community Announcements"
+        },
+        {
+          "gid": "1805065414348861",
+          "title": "2.0.4a Update (Revised)",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1805065414348861",
+          "contents": "**Version 2.0.4 – A Big Jump! 🚀** This milestone update delivers long-awaited features, performance upgrades, and the return of fan-favorite content—elevating GEORGIE–YOLKIE beyond the Legacy edition in both quality and speed. This version forms the foundation for the upcoming Nintendo Switch 2 release, now entering certification. 💾 *Game saves from previous patches remain compatible (excluding Legacy).* 🌟 What's New - **Revamped Dialogue System** Faces now rendered in full 3D, complete with expressive animations and timing-based speech flow. Players can now skip dialogue segments and enjoy more natural pacing—an overhaul built from scratch and long requested by the community. - **Enhanced Visual Fidelity** - True-to-life depth-of-field for backgrounds and distant objects - File and World Select screens redesigned for clarity and atmosphere ⚙️ Performance Improvements - Faster mesh rendering & refined occlusion culling - World load times drastically reduced - Memory usage slashed by up to 50% - Optimization across upscaling, asset compression, and installation footprint - Switched to Mono for parity across platforms and mod support - Eye Tracking raycasting enhanced for precision 🐛...",
+          "date": 1752540454,
+          "tags": [
+            "patchnotes"
+          ],
+          "feedlabel": "Community Announcements"
+        }
+      ]
+    },
+    "3588260": {
+      "title": "Georgie-Yolkie 64: The Furry Tale",
+      "path": "/title/gy64furrytale/",
+      "checked_at": "2026-12-30T22:46:53.244437+00:00",
+      "items": [
+        {
+          "gid": "1851729137133518",
+          "title": "Patch 1.3.0 Update / December 2026",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137133518",
+          "contents": "Georgie-Yolkie 64: The Furry Tale — Update Notes • Improved camera behavior on death, falls, and respawns to reduce delayed follow and views through level geometry. • Added randomized visual variety to rat-like enemies based on difficulty; bosses are unchanged. • Updated tutorial tips to match the active controller or keyboard/mouse controls, with smoother fades and text-fitting backgrounds. • Added animated contextual popups for discoveries, enemies, hazards, and puzzle hints, with varied wording. • Fixed an enemy-spawn error that could occur when applying visual variations. • Added faster fade and pop animations to the Pause, Shop, and Upgrade menus. • Fixed pausing so gameplay stops while the Pause Menu is open, while its animations continue. • Added a dimmed snapshot of gameplay behind paused menus. • Added animated fade-and-pop transitions to the Pause, Shop, Upgrade, and Tale Data menus. • Improved pause behavior so gameplay pauses while menu animations continue. • Expanded Tale Data with live progress for chapters, collectibles, weapons, and armor. • Improved menu button input and preserved the selected fullscreen mode when changing graphics quality. • Fixed pause-menu behav...",
+          "date": 1797342303,
+          "tags": [
+            "patchnotes"
+          ],
+          "feedlabel": "Community Announcements"
+        },
+        {
+          "gid": "1832065502812629",
+          "title": "Patch 1.2.1 Update / May 2026",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1832065502812629",
+          "contents": "🐾 Georgie Yolkie: The Furry Tale — Update 1.2.1 Patch Notes A quality-of-life and stability update focused on smoother combat, steadier framerate, and a more reliable end-of-level flow. --- 🐉 Combat & Enemy AI • Smoother enemy reactions. Beasts in every biome (Jungle, Desert, Snow, Army camps) now share a cached audio system, so attacks, shouts, and death sounds play instantly with no hitch on first encounter. • Dragon boss tuned. Cached internal references for cleaner shockwave attacks and more reliable head-tracking on the player. • Throwing knives are now lighter on physics and no longer allocate memory every frame in flight, eliminating a small stutter during heavy combat. • Grabable objects (rocks, pots, props) react more reliably on throw and properly clean up collisions after impact. 🎮 Player Feel • Eating meat / using hearts no longer leaks audio sources, fixing a slow memory creep on long play sessions. • Player damage handling is fully null-safe — no more rare crashes when hit while holding a grabbed object. • Pushable boxes behave consistently when shoved across surfaces. 🎥 Camera • Smoother zoom and orbit with cached camera references for steadier framerate. • Right-sti...",
+          "date": 1778169706,
+          "tags": [
+            "patchnotes"
+          ],
+          "feedlabel": "Community Announcements"
+        },
+        {
+          "gid": "1830797770238413",
+          "title": "Patch 1.2 / April 2026",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1830797770238413",
+          "contents": "# 🐾 Georgie-Yolkie 64: Furry Tale — Update 1.2 Patch Notes **Out now on Steam!** --- Hey everyone! 🎉 Version 1.2 is here, and it's a big one. We've been working hard on making the game feel smoother, snappier, and a whole lot more fun to play. Here's everything that's new! --- ## 🐛 Bug Fixes ### The game no longer crashes during combat Some of you reported crashes happening mid-fight, especially after entering new areas or during big brawls with lots of enemies. We've tracked this down and squashed it. Go wild! ### Enemies no longer rocket across the screen at high framerates If you were playing at 120fps or 144fps, you may have noticed enemies (and Georgie herself!) flying absurdly far when knocked back. This was a physics timing bug — everything should now behave the same no matter what framerate you're running at. ### Weapon wheel no longer forgets what you were holding Opening the weapon select wheel was resetting your highlighted slot back to the first weapon every single time, even if you had something else equipped. It now remembers correctly. --- ## ✨ New & Improved ### Georgie's tail is back — and now physically sways! 🐱🐾 In the original release, Georgie's tail was cut due...",
+          "date": 1777118684,
+          "tags": [
+            "patchnotes"
+          ],
+          "feedlabel": "Community Announcements"
+        },
+        {
+          "gid": "1819386365090688",
+          "title": "Georgie-Yolkie 64 1.1.0 Update",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1819386365090688",
+          "contents": "Georgie‑Yolkie 64: The Furry Tale – Update 1.1.0 🐾✨This adventure keeps getting smoother! We’ve rolled out a fresh engine upgrade, polished performance, and added new quality‑of‑life features to make Georgie’s journey even more magical.⚙️ Core ImprovementsUpgraded to a new engine version for improved stability and future development.Complete code refactor: streamlined systems, boosted performance, and fixed lingering bugs.🎮 Gameplay & ControlsAdded the ability to zoom the camera in and out with the mouse, giving PC players more flexibility beyond controller and keyboard keys.🛠️ Bug FixesFixed UI errors that could prevent the Shop and Upgrades menus from working properly.Fixed character jitter at high FPS by refactoring movement code for smoother animation.✨ Georgie‑Yolkie 64: The Furry Tale now runs smoother, feels more responsive, and gives you more control than ever. ",
+          "date": 1766078153,
+          "tags": [
+            "patchnotes"
+          ],
+          "feedlabel": "Community Announcements"
+        },
+        {
+          "gid": "1809869179993708",
+          "title": "N64 returns to Nintendo Switch!",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1809869179993708",
+          "contents": "We are excited to announce that GEORGIE-YOLKIE 64 is now on Nintendo Switch! The game is also compatible with Nintendo Switch 2.You can grab your copy for the following regions:https://www.nintendo.com/us/store/products/georgie-yolkie-64-the-furry-tale-switch/ (USA)https://ec.nintendo.com/AU/en/titles/70010000096224 (Europe / PAL)JAP region release Sep. 11",
+          "date": 1756887111,
+          "tags": null,
+          "feedlabel": "Community Announcements"
+        },
+        {
+          "gid": "1809869179993696",
+          "title": "Patch / September 2025 / #1.0.5",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1809869179993696",
+          "contents": "The game engine has been upgraded for performance and bug fixes Mesh LOD levels have now been optimized Fixed certain progression softlocks that could occur. This patch aligns the game with the Nintendo Switch version. Fixed a bug that could occur with the Lion boss which could result in an infinite loop upon defeat Fixed a bug where it was possible to clip out of bounds when fighting the Dragon boss. Fixed a bug where it could become impossible to jump across the waterfall. Fixed performance issues that could occur in Felina Town. Diagnostics data is now collected automatically and sent to Spacefarer Games, to help resolve future issues and performance targets. See our privacy policy for these changes. ",
+          "date": 1756886480,
+          "tags": [
+            "patchnotes"
+          ],
+          "feedlabel": "Community Announcements"
+        },
+        {
+          "gid": "1803527891492352",
+          "title": "Patch / June 2025 / #1.0.4",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1803527891492352",
+          "contents": "Updated mouse cursor graphic that was missing before. Locked Framerate to 60FPS to prevent breaking game logic and enemies on high refresh monitor rates Now fading transitions between loading screens Fixed frame lag delays when performing certain actions. Fixed performance drops when navigating the pause menu. ",
+          "date": 1750902572,
+          "tags": [
+            "patchnotes"
+          ],
+          "feedlabel": "Community Announcements"
+        },
+        {
+          "gid": "1802893906808190",
+          "title": "Patch / June 2025 / #1.0.2",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1802893906808190",
+          "contents": "Upgraded Engine Version Fixed a Bug with level 11 in which it would be difficult to cross the gap in the bridge to the other side. Fixed collision issues with certain walls. Updated to include full native Linux and macOS support. ",
+          "date": 1750547693,
+          "tags": [
+            "patchnotes"
+          ],
+          "feedlabel": "Community Announcements"
+        },
+        {
+          "gid": "1799817379592984",
+          "title": "Patch / May 2025 / #1.0.1",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1799817379592984",
+          "contents": "Fixed a bug where an incorrect upgrade would sometimes be performed when selecting from the Upgrades Menu. Fixed the level bounding boxes in Felina Town to prevent getting stuck out of bounds. Added missing particle effects. Improve game engine runtime performance. ",
+          "date": 1747651570,
+          "tags": [
+            "patchnotes"
+          ],
+          "feedlabel": "Community Announcements"
+        },
+        {
+          "gid": "1799088287963397",
+          "title": "Game Release / May 2025 / #1.0",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1799088287963397",
+          "contents": "Thanks to your feedback, we've made the following improvements and additions in GEORGIE-YOLKIE 64 and released the final build! Fixed a bug where chests could be opened when returning to the same level again and re-opening the same chest, making it possible to obtain items and upgrades too early. Fixed a bug with the Upgrades UI where it was no longer possible to select another upgrade when changing the level on the tree. Replaced placeholder image for final boss on Level Data screen. Mitigated a crash that could occur after defeating Rattie and putting the game in a unrecoverable state. Added missing Level Exit indicators from Level 4 onwards. ",
+          "date": 1747068600,
+          "tags": [
+            "patchnotes"
+          ],
+          "feedlabel": "Community Announcements"
+        }
+      ]
+    },
+    "2744390": {
+      "title": "The Dawning Clocks of Time",
+      "path": "/parallax-home-2-2/",
+      "checked_at": "2026-12-30T22:46:53.533604+00:00",
+      "items": [
+        {
+          "gid": "1832065502814657",
+          "title": "Windows DirectStorage Patch / Bugfixes",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1832065502814657",
+          "contents": "This is a engine and bugfix patch specific to Windows only. •Upgraded the game's internal engine version for performance and stability improvements. •Added DirectStorage support for significantly improved load times when the game is installed and run from an NVMe drive. •Improved overall game performance by optimizing update loops and object pooling in combat and exploration systems. •Enhanced integration between combat, exploration, and storytelling, resulting in smoother transitions and a more cohesive gameplay experience. •Refactored dialog and cutscene handling to robustly pause/resume gameplay and properly enable/disable actors. •Improved event-driven system transitions for interactions, dialog, and cutscenes. •Upgraded Director's Cut engine version to 7.0.1 with performance and stability fixes.",
+          "date": 1778236619,
+          "tags": [
+            "patchnotes"
+          ],
+          "feedlabel": "Community Announcements"
+        },
+        {
+          "gid": "1830797770234602",
+          "title": "Announcing Time Hunter's Expansion DLC",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1830797770234602",
+          "contents": "We are very pleased to announce the upcoming DLC, Time Hunter's Expansion, a complete, free overhaul for the game is coming soon! Add to your wishlist today to get notified of updates!",
+          "date": 1776990730,
+          "tags": null,
+          "feedlabel": "Community Announcements"
+        },
+        {
+          "gid": "1830163047264783",
+          "title": "Update 1.5.1904.51",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1830163047264783",
+          "contents": "The Dawning Clocks of Time Remake — Update 1.5.1904.51Combat feels sharper, the ATE combat slot system is now fully integrated into battles and several effect-leaking bugs have been squashed, along with the cut map feature being restored. We've also fixed many game progression bugs that could occur.⚔️ Combat Improvements Input Buffering Melee combo attacks now support input buffering — press attack during a swing and the next hit queues up automatically, making combos feel responsive and fluid. Hit Stop Landing a melee hit now triggers a brief freeze-frame hit stop for extra impact — a subtle 60ms pause that makes every swing feel like it connects. 🎰 Active Time Effects (ATE) — OverhaulThe Active Time Effects slot system has been completely reworked. Combat-Reactive Spins The ATE now automatically spins as soon as a battle starts — no waiting around. During combat, landing 4 consecutive hits triggers an automatic spin. A cooldown prevents spam so spins stay dramatic and meaningful. Reel-by-Reel Stops Reels now stop one column at a time from left to right. When two reels match and a win is likely, the final reel pauses with dramatic anticipation before revealing the result. Five ATE...",
+          "date": 1776636758,
+          "tags": null,
+          "feedlabel": "Community Announcements"
+        },
+        {
+          "gid": "1830163047261226",
+          "title": "Update 1.5.1704.50",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1830163047261226",
+          "contents": "The Dawning Clocks of Time Remake — Update 1.5A massive quality-of-life, stability, and feature update. This is the definitive way to experience The Dawning Clocks of Time. 🔫 NEW — Laser SightTake aim with a brand-new LaserSight. A red laser beam projects from your weapon's muzzle and paints a glowing dot on whatever you're pointing at. When you've got an enemy in your sights, the dot flashes and intensifies — so you always know when you're about to land that critical shot. The laser hides automatically for melee weapons and when you're not aiming, keeping the screen clean when it matters. 🎯 NEW — Z-Target Lock-OnYou can now lock onto enemies while aiming. A red animated arrow hovers above your target, bobbing and pulsing so you never lose track during chaotic fights. Press TAB (keyboard) or L (gamepad) to cycle between nearby threats. Dead enemies and those out of range are automatically skipped — your focus stays where it needs to be. 🗺️ NEW — Navigation ArrowsFinding your way through the world just got easier: Blue arrows now appear above nearby pickup items (weapons, documents, maps, and more) when you're within range — no more walking past crucial items in dark rooms. Green ar...",
+          "date": 1776453848,
+          "tags": [
+            "mod_reviewed",
+            "ModAct_1878895840_1776454297_0",
+            "mod_require_rereview"
+          ],
+          "feedlabel": "Community Announcements"
+        },
+        {
+          "gid": "1830163047255725",
+          "title": "THE DAWNING CLOCKS OF TIME — UPDATE 1.5 IS COMING",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1830163047255725",
+          "contents": "The timestream is shifting again — and the next wave of improvements is nearly here. We’re preparing to roll out Update 1.5, a substantial upgrade focused on bug fixes, performance boosts, quality‑of‑life improvements, and graphical enhancements across the entire game.This update is designed to refine the foundation of The Dawning Clocks of Time Remake while we continue building the massive Time Hunter’s Expansion, a full game overhaul that will redefine progression, environments, systems, and narrative depth.Update 1.5 isn’t just a patch — it’s the stabilising pulse before the next great leap.What’s Coming in Update 1.5Performance EnhancementsExtensive Bug FixesFixes for several community‑reported progression issuesAI behaviour improvements and encounter stability updatesCleanup of collision errors, UI inconsistencies, and rare soft‑locksContinued refinement of Chrono Rift behaviour and edge‑case scenariosVisual & Graphical UpgradesEnhanced lighting passes for a more mythic, cinematic atmosphereUpdated materials, textures, and environmental detailsImproved clarity for ability VFXAdditional polish to character shading and relic presentationThe Time Hunter’s Expansion — Full Game Ov...",
+          "date": 1776277052,
+          "tags": null,
+          "feedlabel": "Community Announcements"
+        },
+        {
+          "gid": "1802893906820766",
+          "title": "Next Up..",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1802893906820766",
+          "contents": "Game PremiseWhen time fractures, only a rogue can mend its pieces.In a universe ruled by a faltering Federation and haunted by ancient forces, bounty hunter Sven Chandra uses a forbidden device—The Dawning Rune—to traverse space and time. Sent to thwart a cosmic war over a reality-shattering artifact, he defies orders, uncovers betrayals, and forges uneasy alliances with outcasts, androids, and one Earth woman who may hold the key to galactic salvation.From desert outposts and moonlit hotel rooms to star-forged ruins and haunted Progenitor relics, Sven races against the Karaks—ruthless creatures who seek to bend time itself to their will. But as the clocks of fate tick forward, Sven must choose: duty to his fractured galaxy, or a fragile chance at love and home.The Dawning Clocks of Time is a sweeping sci-fi drama of war, betrayal, forgotten magic, and what it means to be human when humanity is light years away.Now features Active Battles, multiplayer (local), team members and allies battle with you, third person shooter / Rune System / Rune Grid and so much more.The game now aligns much closer to the original visionSpace battles, combat and total rework of all subsystemsAnd, as a ...",
+          "date": 1750582031,
+          "tags": null,
+          "feedlabel": "Community Announcements"
+        },
+        {
+          "gid": "1797820624520872",
+          "title": "Director's Cut HD Upscale (7.0) Update",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1797820624520872",
+          "contents": "https://store.steampowered.com/news/app/1730630/view/532096678169150080 The Director's Cut HD (Original) has now been updated to be included with The Dawning Clocks of Time Remake. It will automatically be downloaded for all existing owners.",
+          "date": 1745660058,
+          "tags": [
+            "patchnotes"
+          ],
+          "feedlabel": "Community Announcements"
+        },
+        {
+          "gid": "1793384379404209",
+          "title": "1.4.0.0305.32 Update",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1793384379404209",
+          "contents": "We are pleased to release a major update for THE DAWNING CLOCKS OF TIME REMAKE. This major upgrade to the newer version of the game engine fixes bugs, improves performance and lays the future groundwork for the upcoming Content Update 1. Lighting and details in the game have been also significantly improved, and many quality of life code tweaks have been made to the game. We will release further information regarding the Content Update as development and testing progresses.",
+          "date": 1741349205,
+          "tags": [
+            "patchnotes"
+          ],
+          "feedlabel": "Community Announcements"
+        },
+        {
+          "gid": "1790214123109348",
+          "title": "The Dawning Clocks of Time (Original) Director's Cut now included!",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1790214123109348",
+          "contents": "We are pleased to announce the inclusion of The Dawning Clocks of Time (Original) Director's Cut with REMAKE. On Windows systems, it has been added as a launch option from your Steam library. We made the decision to include the Director's Cut of the original game for players new to the franchise which will bring the entire universe to you in a cohesive way. The original game is a 2.5D Turn Based RPG which was adapted from the novel, of which the 3D REMAKE was adapated from the original game, with flourishes and decisions made for when it made the 3D jump! We highly recommend you play the Director's Cut if you've never seen it before! https://store.steampowered.com/news/app/1730630/view/497186173135880619 Additionally, we have updated the macOS and SteamOS/Linux version in line with the Windows version of REMAKE.",
+          "date": 1738313568,
+          "tags": [
+            "patchnotes"
+          ],
+          "feedlabel": "Community Announcements"
+        },
+        {
+          "gid": "1790214123093536",
+          "title": "1.2.0.0130.31 Patch",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1790214123093536",
+          "contents": "This important patch fixes issues reported to us by players, and improvements based on feedback for THE DAWNING CLOCKS OF TIME REMAKE. Fixed Chariot being invisible in Vita Base when starting the first mission to Aether. This was caused by a race condition. Fixed save point being stuck in floor in Sven's room by moving it just outside by the door, preventing clipping through the floor upon reloading. Due to the nature of the pathfinding, it is recommended to save outside Vita Base in the future. Visit this link to patch your save file if you have encountered this softlock already. Improved FPS in Vita Base by optimizing culling distance. Removed uneeded graphic downscaling left over from the Nintendo Switch port. Fixed an issue installing the game on macOS. A race condition can arise in software when a computer program has multiple code paths that are executing at the same time. If the multiple code paths take a different amount of time than expected, they can finish in a different order than expected, which can cause software bugs due to unanticipated behavior.",
+          "date": 1738270362,
+          "tags": [
+            "patchnotes"
+          ],
+          "feedlabel": "Community Announcements"
+        },
+        {
+          "gid": "1789580505473824",
+          "title": "1.2.0.1121.30 Patch A",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1789580505473824",
+          "contents": "This first patch of the year is a revision of the previous, which fixes provisioning and launch issues that could occur when using Proton on Steam Deck devices for the Win64 version.",
+          "date": 1738083293,
+          "tags": [
+            "patchnotes"
+          ],
+          "feedlabel": "Community Announcements"
+        },
+        {
+          "gid": "1783872411979142",
+          "title": "1.2.0.1121.30 Patch",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1783872411979142",
+          "contents": "This is an important patch that resolves issues, fixes bugs and improves performance and graphics of the game in general. It is the first of the 1.2 patches that will be followed by the 'Content Update' patch which is currently being worked on. Changes / Fixes We've fixed launch issues that could occur under certain configurations on Windows 10/11. (DRM Failsafe check) Fixed an issue that would cause the game to hang on a black screen when starting a new game without save data under certain conditions (regression from SDK patch) We've improved lighting and graphical fidelity of the game overall. We've improved rendering performance. We've fixed certain camera bugs. Backends Updated Microsoft SDK version Updated Autokinetic version (Spatial Surround) ",
+          "date": 1732190032,
+          "tags": [
+            "patchnotes"
+          ],
+          "feedlabel": "Community Announcements"
+        }
+      ]
+    },
+    "3189010": {
+      "title": "The Mansion of the Macabre",
+      "path": "/title/the-mansion-of-macabre/",
+      "checked_at": "2026-12-30T22:46:53.535622+00:00",
+      "items": [
+        {
+          "gid": "1842846814448781",
+          "title": "1.5.1 Update",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1842846814448781",
+          "contents": "Fixed camera overlap issues, more evident in hallways leading from lobby ",
+          "date": 1788604070,
+          "tags": [
+            "patchnotes"
+          ],
+          "feedlabel": "Community Announcements"
+        },
+        {
+          "gid": "1842846814444254",
+          "title": "1.5.0 Update",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1842846814444254",
+          "contents": "The Mansion of Macabre — Update 1.5 Update 1.5 brings a major round of visual polish, faster loading, improved combat feedback and a wide range of fixes based on community feedback. Thank you to everyone who reported issues and shared suggestions in the Steam Discussions. --- ## Highlights - Upgraded game engine version for future-proofing, performance and stability. - The Manor now loads asynchronously and prioritizes the room containing the player making getting into gameplay quicker. - Menus and UI have received new animations and a subtle click-distortion effect - Aiming, weapon handling, hints and save loading are more reliable - Numerous reported gameplay, camera, UI and compatibility issues have been fixed - Fixed bug where a lens flare would appear under the player's feet when the Lamp is equipped. --- ## Faster Manor Loading - Reworked the Manor into independently streamed room and area sections - The room containing the player's saved position now loads first when continuing a game - Gameplay becomes available sooner while the remaining Manor areas load asynchronously in the background - New games prioritize the lobby so the opening Manor sequence starts faster - Prevente...",
+          "date": 1788458666,
+          "tags": [
+            "patchnotes"
+          ],
+          "feedlabel": "Community Announcements"
+        },
+        {
+          "gid": "1839676055882092",
+          "title": "1.4.1 Update",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1839676055882092",
+          "contents": "Fixed pickups failing to initialise correctly and prevented items disappearing when inventory is full. Hardened inventory stacking, merging, removal, equipment, and corrupted-save handling. Fixed child-collider interactions, stale prompts, pause-lock states, invalid choices, and scene transitions. Made pooling, spawned objects, character switching, save databases, and UI queues resilient to missing references. Fixed the thrown-lamp event, Nightgaunt flag logic, disabled demo-ending scene fallback, timers during pauses, and several audio/component null crashes. Reduced repeated scene searches, rotations, allocations, preview work, and other runtime overhead. Improved Xbox/UWP-specific graphics, save, platform detection, and dependency behavior. Added safer handling for disabled/missing scenes and malformed legacy save data.",
+          "date": 1785319672,
+          "tags": [
+            "patchnotes"
+          ],
+          "feedlabel": "Community Announcements"
+        },
+        {
+          "gid": "1832065502815485",
+          "title": "1.3.1 Patch",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1832065502815485",
+          "contents": "This is a Windows-only patch designed to improve performance on supported DirectX 12 systems and Windows bugs caused by GPUs. Fixed water visual glitches in the underground Added DirectStorage support for faster loading on NVMe drives Upgraded game engine version Fixed bugs. ",
+          "date": 1778252960,
+          "tags": [
+            "patchnotes"
+          ],
+          "feedlabel": "Community Announcements"
+        },
+        {
+          "gid": "1830797770234624",
+          "title": "1.3.0 Update",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1830797770234624",
+          "contents": "# Mansion of Macabre — 1.3.0 Update Notes---## What's New### 🌍 New LanguagesThe game is now available in four new languages — just head to Settings to switch at any time, no restart needed.- Dutch- German- Spanish- FrenchEverything is translated — menus, item descriptions, documents, dialogue and all on-screen prompts.---### 🎭 Characters Look BetterAll character models have been given a visual refresh. Skin and clothing look more realistic under different lighting conditions, and animations between actions — walking, aiming, attacking — blend together much more naturally with no jarring jumps.---### 🕯️ Lighting OverhaulEvery area of the mansion has been relit. Shadows are deeper and sharper, and light sources like candles, lamps and windows actually cast warm, believable colour onto nearby walls and surfaces. Fog has been adjusted room by room to make each area feel distinct without making it hard to see what you're doing.---### 🔫 Shooting Feels and Looks Better- The laser sight beam is sharper and stays locked on the nearest enemy properly — it no longer briefly jumps to the wrong target- Bullet trails look smoother and are easier to follow in both bright and dark rooms- Bullet ho...",
+          "date": 1776992368,
+          "tags": null,
+          "feedlabel": "Community Announcements"
+        },
+        {
+          "gid": "1808601382521068",
+          "title": "1.2.0 (English) Update",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1808601382521068",
+          "contents": "The game's engine has been upgraded to increase performance, LOD model optimizations have been made, we've fixed bugs with the title screen and button selections and made other improvements.Alternative languages will be upgraded in a future 1.2.1 Patch that is currently being worked on to perfect translations.",
+          "date": 1755981124,
+          "tags": [
+            "patchnotes"
+          ],
+          "feedlabel": "Community Announcements"
+        },
+        {
+          "gid": "1794830910907577",
+          "title": "1.1.0 (English) Update",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1794830910907577",
+          "contents": "We are pleased to announce the release of the 1.1.0 (English) update for THE MANSION OF THE MACABRE. With this upgrade we have released a new version of the game engine, made significant graphical, performance and bug fixes, along with some minor content additions. More specifically; Graphics Restored missing normal maps for walls and objects that lacked depth, such as patterns on wallpapers The Mansion's exterior model has now been completely redone and has much more charm and more graphically advanced than the original. This is even more evident when shown at the ending of the game in daylight. The exterior wall of the grounds was untextured before, this has now been fixed. Improved the terrain and details when viewing the instant death when attempting to open the mansion front door. Decals such as dust particles in the Attic and Cellar have been added Lighting has been significantly improved and corrections made where shadows were rendered improperly The lobby has been significantly improved with new lighting effects and models Increased texture resolution for models throughout. Bug Fixes Some objects were difficult to push before or could not be pushed entirely. This has been f...",
+          "date": 1742569436,
+          "tags": [
+            "patchnotes"
+          ],
+          "feedlabel": "Community Announcements"
+        },
+        {
+          "gid": "1787858252772940",
+          "title": "The Mansion of The Macabre - Now on Nintendo Switch",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1787858252772940",
+          "contents": "We are happy to announce that The Mansion of The Macabre has now been released on Nintendo Switch, and optimized to play on the go! You can grab your copy from the Nintendo eShop Explore the Crowley Manor and unravel the secrets of the Occult. Inspired by the Works of HP Lovecraft and a love letter to classic 90’s survival horror games. Michael Praise and Diana Eden investigate the paranormal in this return to classic survival horror. Explore the Crowley Manor and unravel the secrets of the Occult. Inspired by the Works of HP Lovecraft and a love letter to classic 90’s survival horror games. Featuring an ancient evil and occult conspiracy, Cthlulu and his macabre creatures have their grip on the estate in 1920’s Florida Wetlands. You go in freely, but will you leave the same way? The mansion is entombed by the creature on the threshold. Only by defeating an old evil will it release it’s grasp and allow you to escape, but perhaps without your sanity intact… Featuring two characters to choose from with an intricately written story, platform elements, puzzle solving and classic 90’s survival horror tropes, explore the mansion of the Crowley Family and find and defeat the underbelly of...",
+          "date": 1735978547,
+          "tags": null,
+          "feedlabel": "Community Announcements"
+        },
+        {
+          "gid": "1785321795731375",
+          "title": "The Mansion of The Macabre now on XBOX!",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1785321795731375",
+          "contents": "The Mansion of The Macabre's first console release is here! XBOX Fans rejoice as the Mansion of The Macabre is now out on XBOX ONE, Series X|S! You can download it from the XBOX Store at: https://www.xbox.com/en-gb/games/store/the-mansion-of-the-macabre/9mzs5j7s0gt8 PlayStation 5 and Nintendo Switch releases are to follow, so stay tuned!",
+          "date": 1733741814,
+          "tags": null,
+          "feedlabel": "Community Announcements"
+        },
+        {
+          "gid": "6211118320240546302",
+          "title": "1.0.5 Patch",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/6211118320240546302",
+          "contents": "We have added Spanish Language Support. We have fixed minor performance issues and stuttering in the Attic / 3F. We have fixed a bug with the Lantern. ",
+          "date": 1728975095,
+          "tags": [
+            "patchnotes"
+          ],
+          "feedlabel": "Community Announcements"
+        },
+        {
+          "gid": "6931694080295959715",
+          "title": "Italian Language now avaliable",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/6931694080295959715",
+          "contents": "The Italian version of The Mansion of The Macabre is now ready for use.",
+          "date": 1728672835,
+          "tags": [
+            "patchnotes"
+          ],
+          "feedlabel": "Community Announcements"
+        },
+        {
+          "gid": "6350729003510640557",
+          "title": "French Language Support added",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/6350729003510640557",
+          "contents": "We've now re-added French language support for The Mansion of The Macabre. To Switch to French (Steam should set this automatically if you have set Steam to download in French), Select the game properties, then under general, select 'French' as the Language. Additional languages are currently being tested and will be added soon.",
+          "date": 1728350825,
+          "tags": [
+            "patchnotes"
+          ],
+          "feedlabel": "Community Announcements"
+        }
+      ]
+    },
+    "1981700": {
+      "title": "Jacob’s Quest",
+      "path": "/title/jacobsquest/",
+      "checked_at": "2026-12-30T22:46:53.529605+00:00",
+      "items": [
+        {
+          "gid": "1847920302230639",
+          "title": "Jacob's Quest 4.0.1 Patch",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847920302230639",
+          "contents": "Jacob’s Quest Anniversary Edition — Update 4.0.1Optional game fixes and a hideable top bar Version 4.0.1 adds an optional patch for several stuck entrances and teleporters, protects cutscenes from weapon switching, and gives you a cleaner view of the adventure with a hideable top bar. New: Game fixes patch Open F1 / controller Start → Game → Game fixes patch. The patch is enabled by default. You can switch these added fixes off if you prefer the original behavior. Your choice is saved and stays in effect when loading normal saves or save states. What does the patch fix?Spencer’s Place B1: corrected an internal passage that could place Jacob on an inaccessible tile. It now uses the intended staircase arrival. Spencer’s Place → Wellspring: corrected stale arrival points on the legacy interior exits, preventing Jacob from appearing in a blocked part of town. Gust Village → Colin’s House: corrected the Mobius Crest teleporter arrival so Jacob appears beside the matching return teleporter, with room to move. Light Temple: corrected both directions of the internal Gemini Crest link so the teleporters use the correct temple layout. Recovery for affected saves: if Jacob loads onto one of t...",
+          "date": 1793187388,
+          "tags": [
+            "patchnotes"
+          ],
+          "feedlabel": "Community Announcements"
+        },
+        {
+          "gid": "1847286114046949",
+          "title": "Jacob’s Quest 4.0 — Customize Your Quest",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847286114046949",
+          "contents": "Hello, adventurers!Version 4.0.0 brings a major refresh to Jacob’s Quest Anniversary Edition. Powered by Spacefarer Retro Engine (Unity), this update focuses on making your adventure easier to customise, easier to return to, and more comfortable to play.From a quick settings menu to optional retro visuals, 2× fast-forward, and save states with screenshot previews, there’s plenty to explore before you take your next step on the quest.Customize your QuestPress F1, click the settings button, or press Start/Menu on your controller to open the new settings panel. Choosing Customize inside the game opens the same panel, so your options are always in one place.Five tabs bring everything together: Controls, Graphics, Sound, Game, and States. The panel slides in smoothly, the game picture moves alongside it, and your adventure pauses while you make changes. Your preferences save automatically.Clear labels, new icons, and settings that stay beside the game picture.Make the picture your ownEnjoy the game’s HD presentation with more ways to choose how it looks on your screen:Optional Soft bloom adds a gentle glow to bright areas.Optional CRT filter adds scanlines and a subtle curve for a retro...",
+          "date": 1793053515,
+          "tags": null,
+          "feedlabel": "Community Announcements"
+        },
+        {
+          "gid": "1834602721198577",
+          "title": "3.2.5 Patch",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1834602721198577",
+          "contents": "Fixed an issue where the door within the mist in Lava Dome is unable to be accessed, and previous path would lead back to the wrong exit. Fixed an issue where music during battle and field would randomly stop playing due to a race condition. ",
+          "date": 1780918574,
+          "tags": [
+            "patchnotes"
+          ],
+          "feedlabel": "Community Announcements"
+        },
+        {
+          "gid": "1834602721197043",
+          "title": "3.2.4 Patch",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1834602721197043",
+          "contents": "Save/load menu nil-window crash fixes. Safer save slot selection and cursor updates. Safer save preview drawing for missing/corrupt slots. Bitmap#smooth= compatibility shim. Missing $game_temp.message_window_showing compatibility. Config menu volume defaults and clamping. Audio playback guards for nil/empty BGM/BGS/ME/SE names. Fixed BGS/ME playback to use the right Audio channels. Safer sprite/window disposal. Startup quit now exits through $scene = nil instead of raising SystemExit. Cache clear no longer forces GC every time; GC is throttled for smoother performance. Safe Sound.play_* methods when $data_system.sounds is missing or nil. Safe Game_CommonEvent access when common event data is absent. Safer random encounter area handling. Dynamic battle actor sprite update instead of assuming exactly 4 party slots. Safer battle sprite disposal and animation checks. Status balloon guard for battlers with no states. Poison bubble performance improvement: pooled bubble bitmap instead of making a new bitmap per bubble. Poison bubble sprite cleanup to avoid leaks. Forest leaf cleanup fix: offscreen leaves now dispose instead of just leaving the array. Title continue check avoids broad Dir...",
+          "date": 1780865823,
+          "tags": [
+            "patchnotes"
+          ],
+          "feedlabel": "Community Announcements"
+        },
+        {
+          "gid": "1832700592790198",
+          "title": "3.2.3 Patch",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1832700592790198",
+          "contents": "Fixed bug with the Teleporter in Kaidge Temple (Next to statue) which warps the player out-of-bounds. Fixed selection bug in battle menus. ",
+          "date": 1778788333,
+          "tags": [
+            "patchnotes"
+          ],
+          "feedlabel": "Community Announcements"
+        },
+        {
+          "gid": "1832065502819243",
+          "title": "3.2.2 Patch",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1832065502819243",
+          "contents": "This patch fixes long standing issues since initial release of the game. Fixed a bug where the game's save system was not showing the correct levels of the characters (until loaded, so Jacob would always default to 1) Fixed another long standing bug where Gold was shown incorrectly on the save system as 0 when that was clearly not the case. Fixed another save bug where an initial index (selected slot) could randomly return nil which could result in a crash or overwrite of an incorrectly selected file. ",
+          "date": 1778415478,
+          "tags": [
+            "patchnotes"
+          ],
+          "feedlabel": "Community Announcements"
+        },
+        {
+          "gid": "1832065502817150",
+          "title": "Patch 3.2.1",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1832065502817150",
+          "contents": "Jacob's Quest Anniversary Edition HD — Version 3.2.1 Patch Notes ══════════════════════════════════════════════════ IMPORTANT FIXES ─────────────── • Fixed game softlock where areas in Pazuzu's Tower could become unpassable, preventing further progression. • Fixed bug where Ifrit Boss will re-spawn after defeating him and re-entering the Mine. • Fixed softlock bug where the blocks in Tower of Babil could no longer be moved, preventing access to the Teleporter. • Fixed block bug in Sealed Temple preventing the same progression issue as in Tower of Babil. • Fixed bug in Waterfall Basin where it was possible to skip the boss, causing the game to crash due to non-completed events. • Fixed bug with the game clock / Time display where it could reset or not cache time properly. • Fixed title screen bug where a game error could appear when attempting to Quit and it would require another keypress to actually quit. • Improved loading time of Title Screen • Fixed loading delay when opening Config Screen VISUAL FIXES AND UPGRADES ──────────── • Upgraded game artworks in Title Screen, Menu Screen, Trophy Screen and Customize screens with better framing and new 3D design • Fixed bloom effect bei...",
+          "date": 1778319358,
+          "tags": [
+            "patchnotes"
+          ],
+          "feedlabel": "Community Announcements"
+        },
+        {
+          "gid": "1830797770236387",
+          "title": "Patch 3.2.0",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1830797770236387",
+          "contents": "Jacob's Quest Anniversary Edition HD — Version 3.2.0 Patch Notes ══════════════════════════════════════════════════ IMPORTANT FIXES ─────────────── • Fixed a crash triggered by scrolling the mouse wheel in certain situations. • Fixed a freeze or crash that could occur during video playback when the game was closed or a scene transition interrupted the video. VISUAL FIXES ──────────── • Fixed a colour tinting bug where some bitmap operations were reading from the wrong colour channel internally. This could cause subtle but incorrect tint colours on certain graphics. Colours will now appear exactly as authored. CONTROLS ──────── • Pressing Escape while remapping a key in the settings menu now cancels the remapping instead of binding Escape as the action key. • The key-capture prompt in the settings menu now displays across two lines so the full message is always visible. PERFORMANCE ─────────── • Reduced per-frame memory allocation overhead in the rendering pipeline. • Improved frame timing stability. Frame pacing should be smoother, especially at higher framerates or on systems with variable refresh displays. • Tile and map geometry is now only recalculated when something actually c...",
+          "date": 1777042088,
+          "tags": [
+            "patchnotes"
+          ],
+          "feedlabel": "Community Announcements"
+        },
+        {
+          "gid": "1819386365092797",
+          "title": "Version 3.1.0.0 – Final Winter Holidays 2025 Release",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1819386365092797",
+          "contents": "Jacob’s Quest Anniversary Edition (HD)Version 3.1.0.0 – Final Winter Holidays 2025 Release✨ What’s New & ImprovedRefreshed title screen with updated visualsEnhanced game artwork for a more immersive experienceUpgraded game engine for smoother performance🛠️ Bug Fixes & Stability ImprovementsFixed Warp Crest in Sand Temple that warped players into a wallFixed Warp Crest in Tower of Babil that warped players into a wallFixed inaccessible Warp Crest in Pazuzu’s TowerFixed Warp Crest in Spencer’s Place that warped players into a wallFixed issue where re‑entering Rope Bridge warped players into a cliffFixed softlock when exiting Lava Dome – Lava Chamber, which previously placed players inside a wallFixed missing door tile in Lava Dome, which made re‑entering an exit impossible",
+          "date": 1766099516,
+          "tags": null,
+          "feedlabel": "Community Announcements"
+        },
+        {
+          "gid": "1815580768404869",
+          "title": "Patch 3.0.14",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1815580768404869",
+          "contents": "Fixed softlock when trying to return from Doom Castle Fixed Wrong Warp glitch when obtaining Key of Fear. Fixed three chests in Waterfall Basin not appearing which prevented unlock of achievement. ",
+          "date": 1762814112,
+          "tags": [
+            "patchnotes"
+          ],
+          "feedlabel": "Community Announcements"
+        },
+        {
+          "gid": "1815034432866357",
+          "title": "Patch 3.0.12",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1815034432866357",
+          "contents": "We've fixed a bug where returning from Doom Castle to Cormac's Ship would warp you into a wall, softlocking progress. We've fixed a bug with Kaidge Temple. ",
+          "date": 1761818452,
+          "tags": [
+            "patchnotes"
+          ],
+          "feedlabel": "Community Announcements"
+        },
+        {
+          "gid": "1814309641613096",
+          "title": "Patch 3.0.11",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1814309641613096",
+          "contents": "Fixed issue where it would be impossible to obtain chest in Volcano. Added missing hookshot point in Pazuzu's Tower that would make it impossible to return to the previous chamber after obtaining the Radiant Shield. ",
+          "date": 1761671512,
+          "tags": [
+            "patchnotes"
+          ],
+          "feedlabel": "Community Announcements"
+        }
+      ]
+    },
+    "2448460": {
+      "title": "Shimazu: The Revenge of a Samurai",
+      "path": "/title/shimazu/",
+      "checked_at": "2026-12-30T22:46:53.532604+00:00",
+      "items": [
+        {
+          "gid": "1803527891716517",
+          "title": "SHIMAZU is now verified on Steam Deck",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1803527891716517",
+          "contents": "",
+          "date": 1751494254,
+          "tags": null,
+          "feedlabel": "Community Announcements"
+        },
+        {
+          "gid": "1803527891481614",
+          "title": "SHIMAZU HD: Silent Requiem Release!",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1803527891481614",
+          "contents": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2448460/5102058857c3bd62b58159387bdda8c1d2d10a0e/header.jpg?t=1750873235 ### **SHIMAZU HD: Silent Requiem – Release Notes** **Version:** 3.0 **Platform:** PC, Steam Deck **The blade returns—sharper, faster, and deadlier.** #### 🔥 What’s New - **Stunning HD Graphics** Every environment, enemy, and animation has been reimagined in high definition. From the eerie glow of cursed temples to the glint of Shimazu’s katana and scarf, the world now pulses with cinematic clarity. - **All-New Game Engine** Rebuilt from the ground up for smoother performance, faster load times, and enhanced physics. Expect tighter controls, more responsive combat, and seamless transitions between levels. - **Revamped Control System** - Full controller remapping support - Enhanced responsiveness for dashing, slashing, and stealth mechanics - Optimized for both keyboard/mouse and gamepad play - Steam Deck and Switch controls fine-tuned for portable precision - **Visual FX Overhaul** Dynamic lighting, particle effects, and atmospheric shaders bring a new level of immersion to every battle and backdrop. - **Audio Enhancements** Remastered sound eff...",
+          "date": 1750874047,
+          "tags": [
+            "patchnotes"
+          ],
+          "feedlabel": "Community Announcements"
+        }
+      ]
+    },
+    "1730630": {
+      "title": "The Dawning Clocks of Time: Original",
+      "path": "/title/tdcotoriginal/",
+      "checked_at": "2026-12-30T22:46:53.785322+00:00",
+      "items": [
+        {
+          "gid": "1847920302230598",
+          "title": "The Dawning Clocks of Time Version 8.0 Update",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847920302230598",
+          "contents": "The Dawning Clocks of Time — Version 8.0A new engine. A smoother journey.Version 8.0 brings The Dawning Clocks of Time – Director’s Cut to Unity, powered by Spacefarer Retro Engine. This major update refreshes the way you experience the game, with widescreen presentation, redesigned settings, new visual options, and more convenient ways to play. A refreshed presentation16:10 widescreen support, with letterboxing where needed to preserve the picture. A redesigned interface with cyan accents, sci-fi icons, and the Dawning Rune. Updated splash artwork and a new Spacefarer intro video. Smooth transitions when starting the game and opening or closing settings. A cleaner top bar displaying the full game title. Settings at your fingertipsOpen settings with F1 or controller Start. Adjust controls, graphics, sound, and gameplay options without leaving the game. Panels fade smoothly into view while the game frame gently resizes around them. Hide the top bar for a clearer view, then move your mouse to the top edge to reveal it again. Make the picture your ownChoose soft bloom for a gentle glow, CRT styling with subtle curvature and scanlines, or subtle film grain for a more cinematic finish. ...",
+          "date": 1793186419,
+          "tags": null,
+          "feedlabel": "Community Announcements"
+        },
+        {
+          "gid": "1797820624505496",
+          "title": "The Dawning Clocks of Time - Director's Cut Update (7.0) Full HD Upscale",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1797820624505496",
+          "contents": "{STEAM_CLAN_IMAGE}/41113431/c2aef985830d0924839261f2923dc82d11f05bff.png To celebrate the 5th Anniversary of the original release of The Dawning Clocks of Time, the very game that kickstarted our indie studio into success has now got the biggest update that we've ever released! With this update, we've replaced the original game's engine with a brand new one, making this full HD Upscale possible. Faster performance, super crisp and smoother graphics and tons of new QOL features make this final release of The Dawning Clocks of Time the definite version to play. We will be uploading videos, screenshots, interviews and our anniversary web portal soon. Also, don't forget to check out the Remake that is part of this franchise. The upgrade is free for all existing owners and you will be upgraded automatically. Note that the download size has increased quite significantly, as the HD Upscaled graphics take much more space on disk than the original. This also bumps up the hardware requirements, and we will be updating the Store page to reflect this accordingly. We are excited as you are to finally release this version of the game and to play it. {STEAM_CLAN_IMAGE}/41113431/428f2bb18088409eb0...",
+          "date": 1745616778,
+          "tags": [
+            "patchnotes"
+          ],
+          "feedlabel": "Community Announcements"
+        },
+        {
+          "gid": "1790214123098830",
+          "title": "The Dawning Clocks of Time - Director's Cut Update (6.0)",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1790214123098830",
+          "contents": "The Dawning Clocks of Time (Original) has been updated to the Director's Cut! For game preservation purposes, we've updated the game to include the 'Director's Cut' materials, that was cut from the planned Remaster before we released REMAKE. We have restored content that was cancelled for the 'Remastered version'. The starting area of Maine has been restored which resembles the areas in the 3D Remake which was used instead, along with the animated Sanctuary City sets as shown in the trailer for the cancelled Remastered DLC. One of the main critiques of the game before this restored version was the over-expanse of the starting area, the new Maine is much quicker to get through now without missing any story elements and matches the novel narrative much closer than before. We have now future proofed for compatibility with dgVoodoo Wrapper, which significantly improves stability, performance (no longer single threaded) and rendering, with the ability to change display settings from the included utility. Updates to the Windows NT Kernel in Windows 11 24H2 made the game no longer launch at all. This new version fixes that. {STEAM_CLAN_IMAGE}/41113431/6e3e1a5bb1e220ca5ba28a20bceb5a7caa0bd...",
+          "date": 1738285512,
+          "tags": [
+            "patchnotes"
+          ],
+          "feedlabel": "Community Announcements"
+        },
+        {
+          "gid": "5762994032410417388",
+          "title": "The Dawning Clocks of Time Remake now live on Kickstarter!",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/5762994032410417388",
+          "contents": "https://clan.akamai.steamstatic.com/images/41113431/5abfe7593b4f96e1bc4c69acfb9127e605a4e48d.jpg The Dawning Clocks of Time Remake has officially launched on Kickstarter! The support from this campaign is really important for our development, so be sure to take a look and consider supporting the game. The Kickstarter campaign will run for 30 days, ending on May 22. There are backer exclusive rewards and backer limited rewards All of these are unique to the campaign. The development keeps going smoothly, and we are confident that the campaign can be a success and will enable us to launch a product that aligns more closely with our vision. Thank you for your support. Spacefarer Research and Development",
+          "date": 1713909415,
+          "tags": null,
+          "feedlabel": "Community Announcements"
+        },
+        {
+          "gid": "5762993398271012676",
+          "title": "The Dawning Clocks of Time Remake Coming September 2024",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/5762993398271012676",
+          "contents": "https://store.steampowered.com/app/2744390/The_Dawning_Clocks_of_Time_Remake?snr=1_2108_9__2107 Wishlist! THE DAWNING CLOCKS OF TIME REMAKE ® - Presented in cinema level HD and 4K graphics, reinventing a indie gem RPG as a Third Person Shooter and Survival game. Written by novelist Jake Stephen Jackson and featuring and epic soundtrack, THE DAWNING CLOCKS OF TIME REMAKE is the sci-fi noir game of the year from Spacefarer Games R&D. Sven Chandra, a bounty hunter from the Federation of Io travels to Earth on his excursions with the Dawning Rune, a relic of alien origin. Meanwhile, 'The Progenitor War' ensues for the battle for a artifact that can bend reality and space travel to the owner's will. In the near future, a giant star is about to supernova, marking extinction for the human race. The Dawning Clocks of Time were set, and only three of the chosen can stop them. They will not wait... Features -Active Battle system with slot mechanic that affects battles differently each time. -Third-person survival shooter with plasma rifles and pistols. Take arms against a huge roster of enemies and travel to diverse planets. -Progress through the story written by Jake Stephen Jackson, cinema...",
+          "date": 1712796073,
+          "tags": null,
+          "feedlabel": "Community Announcements"
+        },
+        {
+          "gid": "5762993398270926939",
+          "title": "The Dawning Clocks of Time Remake Coming September 2024",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/5762993398270926939",
+          "contents": "Wishlist now! https://store.steampowered.com/app/2744390/The_Dawning_Clocks_of_Time_Remake/ THE DAWNING CLOCKS OF TIME REMAKE ® - Presented in cinema level HD and 4K graphics, reinventing a indie gem RPG as a Third Person Shooter and Survival game. Written by novelist Jake Stephen Jackson and featuring and epic soundtrack, THE DAWNING CLOCKS OF TIME REMAKE is the sci-fi noir game of the year from Spacefarer Games R&D. Sven Chandra, a bounty hunter from the Federation of Io travels to Earth on his excursions with the Dawning Rune, a relic of alien origin. Meanwhile, 'The Progenitor War' ensues for the battle for a artifact that can bend reality and space travel to the owner's will. In the near future, a giant star is about to supernova, marking extinction for the human race. The Dawning Clocks of Time were set, and only three of the chosen can stop them. They will not wait... Features -Active Battle system with slot mechanic that affects battles differently each time. -Third-person survival shooter with plasma rifles and pistols. Take arms against a huge roster of enemies and travel to diverse planets. -Progress through the story written by Jake Stephen Jackson, cinematic novelist, ...",
+          "date": 1712794043,
+          "tags": null,
+          "feedlabel": "Community Announcements"
+        },
+        {
+          "gid": "5582843074937506037",
+          "title": "The Dawning Clocks of Time Remake DEMO is now out",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/5582843074937506037",
+          "contents": "We are pleased to announce The Dawning Clocks of Time Remake Demo is now out on Steam! This is an early preview of a section of what the full game will offer. Download today! https://store.steampowered.com/app/2744390/The_Dawning_Clocks_of_Time_Remake/ Note: The demo does not yet include the voice acting which is coming soon!",
+          "date": 1706715506,
+          "tags": null,
+          "feedlabel": "Community Announcements"
+        },
+        {
+          "gid": "5510783579246599679",
+          "title": "The Dawning Clocks of Time Remake - Coming September 2024",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/5510783579246599679",
+          "contents": "Due to the Remake's announcement and development of this huge new game, all future DLC for the Dawning Clocks of Time original game has been cancelled. However, we cannot wait to bring Sven's adventure to life in cinematic quality HD and 4K graphics, along with non-stop action and a more faithful recreation of the events of the book. FAQ -Q. Will there be future updates to the Dawning Clocks of Time original? -A. There won't be any future updates to the game unless a critical bug or crash is discovered. The original game has been polished and updated many times since it's original release, and we plan to do the same to the new game when it is launched. Q. Will I still get support? A. Yes, Spacefarer R&D always provide support for software titles. Q. Will the original game continue to exist alongside the new game? A. Yes, the two games will co-exist so that players can choose what version of the game to play. We are very proud of the original game and we believe it will continue to be a cult-classic right through to the future. Here is the game brief: THE DAWNING CLOCKS OF TIME REMAKE - Presented in cinema level HD and 4K graphics, reinventing a indie gem RPG as a Third Person Shoot...",
+          "date": 1704886945,
+          "tags": null,
+          "feedlabel": "Community Announcements"
+        },
+        {
+          "gid": "5218041989038539043",
+          "title": "Spacefarer Card Game v1.0.3 Patch",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/5218041989038539043",
+          "contents": "-We've fixed an issue that could cause the game to soft lock under certain scenarios when counter attacks were used. This has been addressed. -We've increased the maximum allowed online players from 50 to 100.",
+          "date": 1697616544,
+          "tags": [
+            "patchnotes"
+          ],
+          "feedlabel": "Community Announcements"
+        },
+        {
+          "gid": "6438516944139466624",
+          "title": "Spacefarer Card Game v1.0.2 Patch",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/6438516944139466624",
+          "contents": "-We've added the new Shimazu deck to the game. -We've fixed a multiplayer issue that could cause a crash.",
+          "date": 1697565700,
+          "tags": [
+            "patchnotes"
+          ],
+          "feedlabel": "Community Announcements"
+        },
+        {
+          "gid": "6438516944138191832",
+          "title": "5.7.1710",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/6438516944138191832",
+          "contents": "-We've turned on HD upscaling for The Dawning Clocks of Time on by default in this latest patch. This is so we can tune it's performance on the run-up to the release for the Remastered DLC. -We've fixed a bug in the Spacefarer Card game that would show improper health for certain cards. -We've fixed a bug that could cause a crash in Sanctuary City.",
+          "date": 1697535497,
+          "tags": [
+            "patchnotes"
+          ],
+          "feedlabel": "Community Announcements"
+        },
+        {
+          "gid": "6438516944135742318",
+          "title": "Now featuring the Spacefarer Card Game!",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/6438516944135742318",
+          "contents": "Introducing the Official Spacefarer Card Game! Featuring decks from Spacefarer games, battle against AI or online multiplayer with a traditional elemental based team. -Score points in two rounds to beat your opponent. Each card is worth different points! -Keep on dealing cards from your hand in a fast battle of wits! -Featuring wonderful animations and smooth transitions of play, just like a real card game. -Fair and balanced play between playing different decks. Now included with The Dawning Clocks of Time, when selecting Play via Steam, select the Spacefarer Card Game option.",
+          "date": 1697477431,
+          "tags": [
+            "patchnotes"
+          ],
+          "feedlabel": "Community Announcements"
+        }
+      ]
+    },
+    "1849870": {
+      "title": "amazin’ George Remastered",
+      "path": "/title/amazingeorge/",
+      "checked_at": "2026-12-30T22:46:53.884334+00:00",
+      "items": [
+        {
+          "gid": "4732747437214490274",
+          "title": "New Levels Arriving!",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/4732747437214490274",
+          "contents": "We are excited to announce five new mazes and mini games that are coming to amazin' George Remastered! Make sure to keep an eye on your Steam updates as we approach release!",
+          "date": 1667778659,
+          "tags": null,
+          "feedlabel": "Community Announcements"
+        },
+        {
+          "gid": "5849624375829521311",
+          "title": "SteamOS/Linux Remastered Update",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/5849624375829521311",
+          "contents": "We've now added the remastered version alongside classic for SteamOS / Linux users, meow!",
+          "date": 1652630832,
+          "tags": [
+            "patchnotes"
+          ],
+          "feedlabel": "Community Announcements"
+        },
+        {
+          "gid": "5849624375829369465",
+          "title": "Linux Version now ready, meow!",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/5849624375829369465",
+          "contents": "This is our first, but big update for amazin' George in a while! We are happy to announce the Linux/ SteamOS version is now up, meaning you can play on both Linux, Steam Machines and Steam Deck!",
+          "date": 1652627230,
+          "tags": [
+            "patchnotes"
+          ],
+          "feedlabel": "Community Announcements"
+        },
+        {
+          "gid": "4246335198892447235",
+          "title": "amazin' George Remastered update",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/4246335198892447235",
+          "contents": "-We've fixed some performance issues and bugs. We are aware that the Steam Overlay doesn't work since the latest updates but we will release a patch in the future to address this.",
+          "date": 1645104152,
+          "tags": [
+            "patchnotes"
+          ],
+          "feedlabel": "Community Announcements"
+        },
+        {
+          "gid": "6154735015633404578",
+          "title": "amazin' George Remastered patch update",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/6154735015633404578",
+          "contents": "-We've fixed some bugs.",
+          "date": 1644957502,
+          "tags": [
+            "patchnotes"
+          ],
+          "feedlabel": "Community Announcements"
+        },
+        {
+          "gid": "6154735015633339886",
+          "title": "Remastered Bundle Update!",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/6154735015633339886",
+          "contents": "Meow! We have an exciting but small update, a new launcher front end that presents two wonderful adventures from the get go! We've also made some usual bug fixes and updates for both Classic and Remastered versions.",
+          "date": 1644955964,
+          "tags": [
+            "patchnotes"
+          ],
+          "feedlabel": "Community Announcements"
+        },
+        {
+          "gid": "6154735015628815524",
+          "title": "Remastered Version 1.02",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/6154735015628815524",
+          "contents": "-We've fixed a bug which would stop the treats counter from working after Level 1. -We've added Level 4 to amazin' George Remastered.",
+          "date": 1644848674,
+          "tags": [
+            "patchnotes"
+          ],
+          "feedlabel": "Community Announcements"
+        },
+        {
+          "gid": "6154735015624650768",
+          "title": "Remastered 1.01 patch",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/6154735015624650768",
+          "contents": "We've fixed the title screen to include 'Exit'.",
+          "date": 1644749865,
+          "tags": [
+            "patchnotes"
+          ],
+          "feedlabel": "Community Announcements"
+        },
+        {
+          "gid": "6154735015622815617",
+          "title": "amazin' George Remastered Update",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/6154735015622815617",
+          "contents": "Celebrate with us for the launch of the amazin' George franchise with a beautifully presented remaster of amazin' George, using the latest 3D technologies -Join George in his quest to find his master after entering the dream maze -Improved gameplay and amazing models and textures. An even greater experience but with the option to still play 'classic' amazin' George.",
+          "date": 1644706311,
+          "tags": [
+            "patchnotes"
+          ],
+          "feedlabel": "Community Announcements"
+        },
+        {
+          "gid": "4224939386880268589",
+          "title": "Bugfix Update",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/4224939386880268589",
+          "contents": "We've fixed a few bugs and updated the Spacefarer logo.",
+          "date": 1641570627,
+          "tags": [
+            "patchnotes"
+          ],
+          "feedlabel": "Community Announcements"
+        },
+        {
+          "gid": "4224938027339236586",
+          "title": "Game stopping bug fixed",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/4224938027339236586",
+          "contents": "We've fixed a bug that would require 450 treats instead of 410 treats on Level 4 that could stop players from continuing to the next level if they didn't have sufficient amount. As always, thank you to our players for making amazin' George an even greater experience!",
+          "date": 1641210507,
+          "tags": [
+            "patchnotes"
+          ],
+          "feedlabel": "Community Announcements"
+        },
+        {
+          "gid": "4224938027336856603",
+          "title": "Content Update! (v1.2)",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/4224938027336856603",
+          "contents": "-We've added enemies in the game, the Naughty Fungi, who steal treats from you should they catch you, adding extra challenge to the game. We've adjusted in-game time accordingly to balance this. -We've added a new maze to the Winter Pass where you must save all the piggies! -We've fixed a bug that could cause the balls of wool to dissapear at certain viewing angles. ",
+          "date": 1641154023,
+          "tags": [
+            "patchnotes"
+          ],
+          "feedlabel": "Community Announcements"
+        }
+      ]
+    },
+    "1870210": {
+      "title": "amazin’ George 2",
+      "path": "/title/amazingeorge2/",
+      "checked_at": "2026-12-30T22:46:53.741247+00:00",
+      "items": [
+        {
+          "gid": "5218041989038548275",
+          "title": "Spacefarer Card Game v1.0.3 Patch",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/5218041989038548275",
+          "contents": "-We've fixed an issue that could cause the game to soft lock under certain scenarios when counter attacks were used. This has been addressed. -We've increased the maximum allowed online players from 50 to 100.",
+          "date": 1697616755,
+          "tags": [
+            "patchnotes"
+          ],
+          "feedlabel": "Community Announcements"
+        },
+        {
+          "gid": "6438516944139477583",
+          "title": "Spacefarer Card Game v1.0.2 Patch",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/6438516944139477583",
+          "contents": "-We've added the new Shimazu deck to the game. -We've fixed a multiplayer issue that could cause a crash.",
+          "date": 1697565962,
+          "tags": [
+            "patchnotes"
+          ],
+          "feedlabel": "Community Announcements"
+        },
+        {
+          "gid": "6438516944138216173",
+          "title": "Spacefarer Card Game v1.0.1 Patch",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/6438516944138216173",
+          "contents": "We've fixed a bug in the game where there was incorrect amount of HP for certain cards.",
+          "date": 1697536079,
+          "tags": [
+            "patchnotes"
+          ],
+          "feedlabel": "Community Announcements"
+        },
+        {
+          "gid": "6438516944135899298",
+          "title": "Now featuring the Spacefarer Card Game!",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/6438516944135899298",
+          "contents": "Introducing the Official Spacefarer Card Game! Featuring decks from Spacefarer games, battle against AI or online multiplayer with a traditional elemental based team. -Score points in two rounds to beat your opponent. Each card is worth different points! -Keep on dealing cards from your hand in a fast battle of wits! -Featuring wonderful animations and smooth transitions of play, just like a real card game. -Fair and balanced play between playing different decks. Now included with amazin' George 2, when selecting Play via Steam, select the Spacefarer Card Game option.",
+          "date": 1697481152,
+          "tags": [
+            "patchnotes"
+          ],
+          "feedlabel": "Community Announcements"
+        },
+        {
+          "gid": "5127964289169086752",
+          "title": "amazin' George 2 Digital Deluxe Patch",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/5127964289169086752",
+          "contents": "This patch improves the textures, lighting and adds cel shading to the game as seen on Nintendo Switch. It also fixes multiple bugs and localisation errors.",
+          "date": 1692187350,
+          "tags": [
+            "patchnotes"
+          ],
+          "feedlabel": "Community Announcements"
+        },
+        {
+          "gid": "5036749277226605383",
+          "title": "amazin' George 2 Digital Deluxe Release!",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/5036749277226605383",
+          "contents": "We are very pleased to announce the release of amazin' George 2 Digital Deluxe! This is a free upgrade to all exising users of the previously Nintendo Switch exclusive. More cat and maze and JRPG fun! We've updated George and his friend's appearence to look even cuter and more realistic than ever. New HD graphics and colorful areas to explore! GEORGE RETURNS More cat and maze and JRPG fun! We've updated George and his friend's appearence to look even cuter and more realistic than ever. New HD graphics and colorful areas to explore! DIRECTOR's CUT amazin' George Digital Deluxe restores quests and areas that were cut in the original game. A BIG WORLD The world of Felina, the world of cat dreams is a big one and will take hours of enjoyable turn based RPG gameplay to explore. ROLE-PLAYING AT ITS FINEST A mixture of familiar RPG elements, featuring dozens of locations to explore, diverse 3D characters with cute animation and secrets to find.",
+          "date": 1675879903,
+          "tags": [
+            "patchnotes"
+          ],
+          "feedlabel": "Community Announcements"
+        },
+        {
+          "gid": "4732747437214475172",
+          "title": "amazin' George 2 Digital Deluxe",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/4732747437214475172",
+          "contents": "GEORGE RETURNS More cat and maze and JRPG fun! We've updated George and his friend's appearence to look even cuter and more realistic than ever. New HD graphics and colorful areas to explore! DIRECTOR's CUT amazin' George Digital Deluxe restores quests and areas that were cut in the original game. A BIG WORLD The world of Felina, the world of cat dreams is a big one and will take hours of enjoyable turn based RPG gameplay to explore. ROLE-PLAYING AT ITS FINEST A mixture of familiar RPG elements, featuring dozens of locations to explore, diverse 3D characters with cute animation and secrets to find. Coming Soon For Steam!",
+          "date": 1667778298,
+          "tags": null,
+          "feedlabel": "Community Announcements"
+        },
+        {
+          "gid": "5849624375835755809",
+          "title": "2.0.4 Patch",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/5849624375835755809",
+          "contents": "New Patch, meow! This resolves an issue which would make the battle in Brightwood too oversaturated and light. It also resolves some bugs with achievements.",
+          "date": 1652778715,
+          "tags": [
+            "patchnotes"
+          ],
+          "feedlabel": "Community Announcements"
+        },
+        {
+          "gid": "5849624375823419274",
+          "title": "Linux Build Update",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/5849624375823419274",
+          "contents": "-We've fixed a blackscreen that could happen upon launching the linux version.",
+          "date": 1652486037,
+          "tags": [
+            "patchnotes"
+          ],
+          "feedlabel": "Community Announcements"
+        },
+        {
+          "gid": "5849624375823311138",
+          "title": "Linux Support Added!",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/5849624375823311138",
+          "contents": "We are happy to announce that support for SteamOS is now here with this amazin' George 2 update, meow!",
+          "date": 1652483480,
+          "tags": [
+            "patchnotes"
+          ],
+          "feedlabel": "Community Announcements"
+        },
+        {
+          "gid": "4288001105331383833",
+          "title": "2.0.3 Patch",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/4288001105331383833",
+          "contents": "-We've fixed some bugs. -We've fixed an oversaturation graphical glitch in darkwood,",
+          "date": 1652252077,
+          "tags": [
+            "patchnotes"
+          ],
+          "feedlabel": "Community Announcements"
+        },
+        {
+          "gid": "4348799082208034999",
+          "title": "2.0.2 Patch",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/4348799082208034999",
+          "contents": "-We've added new post processing effects including Bloom and HDR, giving brighter colours and depth. -We've fixed some bugs.",
+          "date": 1652178044,
+          "tags": [
+            "patchnotes"
+          ],
+          "feedlabel": "Community Announcements"
+        }
+      ]
+    },
+    "2630310": {
+      "title": "amazin’ Mage",
+      "path": "/title/amazinmage/",
+      "checked_at": "2026-12-30T22:46:53.768085+00:00",
+      "items": []
+    },
+    "1919850": {
+      "title": "Edgar’s Poetical Nightmare",
+      "path": "/title/edgar/",
+      "checked_at": "2026-12-30T22:46:53.986268+00:00",
+      "items": [
+        {
+          "gid": "5759616966664400768",
+          "title": "Edgar's Poetical Nightmare 2.0.2 Patch",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/5759616966664400768",
+          "contents": "-Fixed a lockup that could occour on Level 2 when passing the chest at the end of the level -Fixed a lockup that could occour when loading Level 5. -Fixed spikes under cogs on level 1 not doing any damage hence allowing the player to get stuck. -Removed load button if the game hasn't been saved yet, preventing a potential crash.",
+          "date": 1714047002,
+          "tags": [
+            "patchnotes"
+          ],
+          "feedlabel": "Community Announcements"
+        },
+        {
+          "gid": "5762994032404765714",
+          "title": "Edgar's Poetical Nightmare 2.0.1 Patch",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/5762994032404765714",
+          "contents": "This is an important patch for Edgar's Poetical Nightmare that fixes issues in the game. -Fixed inverted keyboard controls -Fixed crash when starting level 3 -Added pipe above spike pit making it easier to hit switch on level 1 -Added spikes below cogs preventing getting stuck and dying instead. -Edgar now has faster movement speed than before making certain puzzles easier. -Fixed a race condition that could cause a crash when loading save games. -Fixed a bug that would not load game and return to main menu. -Switch to C++ for optimized performance on Windows.",
+          "date": 1713775488,
+          "tags": [
+            "patchnotes"
+          ],
+          "feedlabel": "Community Announcements"
+        },
+        {
+          "gid": "5762993398272917640",
+          "title": "Edgar's Poetical Nightmare 2.0",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/5762993398272917640",
+          "contents": "-This updated edition for Steam, Nintendo Switch and XBOX overhauls the game significantly since it's initial release. More specifically, these are the changes. -Fixed multiple crash issues when changing levels -Fixed all bugs reported since release. -Added full controller support instead of being locked to keyboard and mouse. -Fixed performance issues -Fixed control bugs. -Fixed certain impassable areas in levels. -Full support for SteamOS / Steam Deck.",
+          "date": 1712841223,
+          "tags": [
+            "patchnotes"
+          ],
+          "feedlabel": "Community Announcements"
+        },
+        {
+          "gid": "4732747437214499778",
+          "title": "Edgar is now a full release",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/4732747437214499778",
+          "contents": "A 'poe', steampunk inspired platformer and hack n slash with a poetic story and challenging platforming and stragety based levels with a unique Ghost Phase shift ability! Featuring retro arcade graphics and charming details, this will keep you entertained for hours. ",
+          "date": 1667778877,
+          "tags": null,
+          "feedlabel": "Community Announcements"
+        },
+        {
+          "gid": "4347669995464486631",
+          "title": "Updated Level Editor Project",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/4347669995464486631",
+          "contents": "We've updated the level editor project from Early Access to final.",
+          "date": 1648832469,
+          "tags": [
+            "patchnotes"
+          ],
+          "feedlabel": "Community Announcements"
+        },
+        {
+          "gid": "4347669995464469976",
+          "title": "Release version",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/4347669995464469976",
+          "contents": "Thanks to all our players of Edgar, we are happy to release the 1.0 version, which ends Early Access. It's been an exciting journey getting the game off the ground and there are even more exciting updates coming soon!",
+          "date": 1648832081,
+          "tags": [
+            "patchnotes"
+          ],
+          "feedlabel": "Community Announcements"
+        },
+        {
+          "gid": "5631194088562193831",
+          "title": "Version 1.02a Early Access",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/5631194088562193831",
+          "contents": "-We've added Level 9 - The Maelstrom -We've made some more changes to Level Editor -We've fixed some graphical bugs",
+          "date": 1647013438,
+          "tags": [
+            "patchnotes"
+          ],
+          "feedlabel": "Community Announcements"
+        },
+        {
+          "gid": "5631194088560177131",
+          "title": "Version 1.0d_1 Early Access Release",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/5631194088560177131",
+          "contents": "We've fixed the ESC button to exit the game when pressed as the menu would get stuck.",
+          "date": 1646965603,
+          "tags": [
+            "patchnotes"
+          ],
+          "feedlabel": "Community Announcements"
+        },
+        {
+          "gid": "5631194088560124011",
+          "title": "1.0c Early Access Release",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/5631194088560124011",
+          "contents": "We've fixed an issue that would prevent loadpoint from level 3 to level 4.",
+          "date": 1646964343,
+          "tags": [
+            "patchnotes"
+          ],
+          "feedlabel": "Community Announcements"
+        },
+        {
+          "gid": "5631194088560054918",
+          "title": "Version 1.0b Early Access",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/5631194088560054918",
+          "contents": "-A huge day one patch is here! We've fixed the following -A game breaking bug that would prevent the next level progression from loading has been fixed. -Improved collisions -Early access build of Level Edit -Many bug fixes.",
+          "date": 1646962700,
+          "tags": [
+            "patchnotes"
+          ],
+          "feedlabel": "Community Announcements"
+        }
+      ]
+    },
+    "2818020": {
+      "title": "Focus Tower",
+      "path": "/title/focustower/",
+      "checked_at": "2026-12-30T22:46:54.029644+00:00",
+      "items": [
+        {
+          "gid": "5762993398273826227",
+          "title": "Version 1.01 Patch",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/5762993398273826227",
+          "contents": "We've added full controller support to the game.",
+          "date": 1712862745,
+          "tags": [
+            "patchnotes"
+          ],
+          "feedlabel": "Community Announcements"
+        }
+      ]
+    },
+    "2333470": {
+      "title": "The Puzzle Factory",
+      "path": "/title/puzzle/",
+      "checked_at": "2026-12-30T22:46:54.176370+00:00",
+      "items": [
+        {
+          "gid": "6438516944139567322",
+          "title": "Version 1.5",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/6438516944139567322",
+          "contents": "We've enabled web services on the Windows build of the Puzzle Factory. This will enable future puzzle updates along with recommended Spacefarer software.",
+          "date": 1697568086,
+          "tags": [
+            "patchnotes"
+          ],
+          "feedlabel": "Community Announcements"
+        },
+        {
+          "gid": "6438516944128358752",
+          "title": "Version 1.4",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/6438516944128358752",
+          "contents": "We are pleased to add the final game to The Puzzle Factory with this patch, Classic Mahjong with lots of modes and play styles. With relaxing music and animated graphics, this will keep you entertained for hours! https://clan.cloudflare.steamstatic.com/images/43724331/d87a08c3ecd87205b7b15e48b3ac3d6f71b3a1ea.png",
+          "date": 1697302386,
+          "tags": [
+            "patchnotes"
+          ],
+          "feedlabel": "Community Announcements"
+        },
+        {
+          "gid": "6438516944127988412",
+          "title": "Version 1.3",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/6438516944127988412",
+          "contents": "We've now added Solitaire to the Puzzle Factory! With leaderboards and excellent replay value! https://clan.cloudflare.steamstatic.com/images/43724331/be56d1fe5c2f064e58a44254efc9ef2ccdab3fa5.png",
+          "date": 1697293615,
+          "tags": [
+            "patchnotes"
+          ],
+          "feedlabel": "Community Announcements"
+        },
+        {
+          "gid": "6438516944125007048",
+          "title": "Version 1.2",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/6438516944125007048",
+          "contents": "-Excellent news! We've now added Spacefarer Chess to the Puzzle Factory in this update. Play an amazing game of chess against clever AI with beautiful presentation! For both WIndows and SteamOS / LInux. https://clan.cloudflare.steamstatic.com/images/43724331/47f586f1ad48842cc3cdc4f9821a2499469c3bd7.png",
+          "date": 1697222916,
+          "tags": [
+            "patchnotes"
+          ],
+          "feedlabel": "Community Announcements"
+        },
+        {
+          "gid": "5246188851834041354",
+          "title": "Version 1.1",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/5246188851834041354",
+          "contents": "-Added controller support for maths game -Fixed bugs -Added exit button to maths game -Added support for Steam Deck and Linux",
+          "date": 1697023029,
+          "tags": [
+            "patchnotes"
+          ],
+          "feedlabel": "Community Announcements"
+        }
+      ]
+    },
+    "2011650": {
+      "title": "SPIRITUS",
+      "path": "/title/spiritus/",
+      "checked_at": "2026-12-30T22:46:54.121872+00:00",
+      "items": [
+        {
+          "gid": "1783238125194250",
+          "title": "Version 1.0.14 Master",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1783238125194250",
+          "contents": "Spiritus 1.0.14 Master With this patch we have made substantial changes to the game's engine, lighting, performance and fixed bugs. We apologize for the delay in patching the game since release last year. Specifics; We've significantly improved performance in this build Lighting is now vastly better than before with improved colour Fixed missing wall textures Updated Spacefarer Brand Ident Upgraded the game's engine version and fixed bugs Game download size and storage requirement is now significantly reduced. Game load times between scene changes is now much quicker Fixed issues with outside dropping FPS Fixed game breaking glitches Fixed crashes from occurring with areas with many trees Added DirectX 12 support. ",
+          "date": 1731539379,
+          "tags": [
+            "patchnotes"
+          ],
+          "feedlabel": "Community Announcements"
+        },
+        {
+          "gid": "5382426458991280332",
+          "title": "Version 1.0.13",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/5382426458991280332",
+          "contents": "Improvements -We've prebaked lighting in the game to improve both lighting detail, colours and fidelity, along with greatly improving performance. -We've pre-baked shaders to improve performance. -We've added slight vigenette post processing. -We've changed the camera angle in the Shed to show the ladder properly instead of it being at an angle that make it difficult to see that it is a ladder. -We've fixed the mapping of the zombie dog textures. -We've Increased the detail of the Monster textures. -We've reduced lag when entering Grounds. -Albert now starts the game with 15 rounds in his Pistol instead of 5. -We've added better lighting in the Subway. -We've added better lighting in the Underground. -Bug Fixes -We've fixed collision on bed in master bedroom. -We've fixed lighting issues with reactor in Lab, it will now illuminate the room properly. -We've fixed map for Grounds being stretched. -We've fixed cutscenes not playing smoothly. -We've fixed collisions with beds in the mansion. -We've fixed the ability to go through the wall when going through the bed on the second floor. -We've fixed the door transition animation not appearing when leaving Master bedroom making the game ...",
+          "date": 1701081857,
+          "tags": [
+            "patchnotes"
+          ],
+          "feedlabel": "Community Announcements"
+        },
+        {
+          "gid": "5382426458980480601",
+          "title": "Version 1.0.12",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/5382426458980480601",
+          "contents": "New! We've now added Game Settings to the main menu . From these settings you have finer control over graphics and audio settings during play. https://clan.cloudflare.steamstatic.com/images/42440233/0cd7cbb2b89f32a64a829d01bb81d5f2ca5e7211.png From the launcher option you can now optimise game files. This will remove unused builds from your installation to reclaim space. Performance -We've optimised the performance of the inside of the mansion. You should now be able to achieve a stable 60FPS in this section. We've done this without losing graphics fidelity. -We've optimised the performance of the Cemetery area. -We've optimised the performance of the Subway area. Bug Fixes & Improvements -We've fixed a rare crash issue when getting a game over and returning to the title screen. -We've fixed a bug where speech would continue playing after closing document. -We've fixed a bug that would make it possible to press other buttons on the title screen while Settings is displayed. -We've fixed a camera outside the Frieght Train which would show out-of-bounds area. -We've optmized the dynamic camera in the cemetery. -We've decreased the load time taken to enter the Mansion Master bedroom. -...",
+          "date": 1700823716,
+          "tags": [
+            "patchnotes"
+          ],
+          "feedlabel": "Community Announcements"
+        },
+        {
+          "gid": "5382426458974057730",
+          "title": "Version 1.0.10",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/5382426458974057730",
+          "contents": "-NEW! We've updated the game's cameras to focus on the character dynamically when moving around instead of being at a fixed point in most areas. This prevents the character being out of screen and causing possible out of bounds which made transitions between cameras difficult to navigate. This has negated the use of the fallback cam so it has been removed. https://clan.cloudflare.steamstatic.com/images/42440233/0bd103268b7894785d467609963f70800f69ebb8.gif Bug Fixes- -The underground now has a fully dynamic camera instead of fixed camera angles, making this action segment easier to play than before. -The Grounds on the way to the shed now has better dynamic angles than before. -The Grounds when on the way to the Mauselem now has better dynamic angles than before. -Fixed improper placing of lamps on doors. -Fixed Mauselem cameras making fighting the boss easier than before. -Fixed Subway camera clipping and only dynamic on certain areas. -Fixed bugged dynamic cameras in mansion living quarters. -We've fixed broken terrain and geometry due to a change in a previous patch. This was especially evident in areas with grass and tree geometry. This has now been addressed. -We've fixed a ter...",
+          "date": 1700670451,
+          "tags": [
+            "patchnotes"
+          ],
+          "feedlabel": "Community Announcements"
+        },
+        {
+          "gid": "5382426458970645975",
+          "title": "Nominate SPIRITUS for Steam Award!",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/5382426458970645975",
+          "contents": "We've been hard at work bringing SPIRITUS to the masses and we would be truly grateful if you would consider nominating the game for the Steam Award! We are also hard at work bringing SPIRITUS 2 - The next chapter to Steam Early Access as we did with SPIRITUS and this could make us bring it much quicker than planned!",
+          "date": 1700589639,
+          "tags": [
+            "steam_award_nomination_request",
+            "mod_hide_library_overview"
+          ],
+          "feedlabel": "Community Announcements"
+        },
+        {
+          "gid": "6560117310276401946",
+          "title": "Version 1.0.7",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/6560117310276401946",
+          "contents": "-We've fixed the TV from overlapping sound when Albert reads important file next to the door. -We've added an audio cue when first entering the mansion, giving brief instruction of what to do. -We've fixed glitched out textures in mansion with lighting effects. -We've fixed a camera glitch near first Static creature causing a delay in transition. -We've added 'Medium' graphic mode to Settings. Medium is now the default, but higher graphics mode can be changed from Settings as on some GPUs it was causing texture glitches. -We've enabled a fallback camera that will automatically enable in certain areas making transitions to cameras much more fluid than before. You'll see this fallback camera in the starting area more often than later in the game due to the very close camera angles that have more chance of missing a transition. -We've fixed a bug that could cause fallback / shoulder cam to look through walls. -We've fixed going out of bounds in Grounds area. -We've fixed a race condition that could cause the front door to become unresponsive. -You can now open the launcher directly from Steam, which allows you to change video settings, check PC system requirements and get support from...",
+          "date": 1700430706,
+          "tags": [
+            "patchnotes"
+          ],
+          "feedlabel": "Community Announcements"
+        },
+        {
+          "gid": "6560117310274532850",
+          "title": "Version 1.06",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/6560117310274532850",
+          "contents": "-We've fixed an issue with the macOS and Linux versions not downloading properly and showing as '0 Bytes'. The game will now download properly for your system. -We've fixed a bug in the Windows version that could result in a crash.",
+          "date": 1700386395,
+          "tags": [
+            "patchnotes"
+          ],
+          "feedlabel": "Community Announcements"
+        },
+        {
+          "gid": "6560117310265491321",
+          "title": "Version 1.0.5",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/6560117310265491321",
+          "contents": "New! -We've added the film grain effect which was missing before. -We've added minor bloom effects to add more contrast to blacks than before, and to shine brighter on objects and monsters. -The flashlight will now add bloom and add refraction when bouncing off metallic surfaces. -Graphics fidelity has been heavily improved in this patch. You'll notice better lighting, shadows and High Dynamic Range (If using a supported monitor and GPU). Bug Fixes -Removed debug code that could potentially cause slowdowns on changing cameras. -Fixed performance hit when entering the grounds by optimizing draw distances and bone weights. -Removed debug objects from Mansion starting scene which caused minor slowdowns. -Fixed error that could potentially freeze enemy movement in Mansion starting scene.",
+          "date": 1700172042,
+          "tags": null,
+          "feedlabel": "Community Announcements"
+        },
+        {
+          "gid": "5322753221338176882",
+          "title": "Version 1.02",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/5322753221338176882",
+          "contents": "We've made some important quality of life feature changes and fixed some bugs in the game. More notably, pressing and holding 'C' during gameplay can toggle the Shoulder Cam which gives you free movement in game if the player is off-screen and 'stuck' between a camera transition. This helps see where you are in the game if this happens. By releasing C and moving to the next camera transition the game will return to it's normal view. This should help prevent scenarios where the player is essentially 'stuck' if they can't return to the next camera shot. Also, we have fixed some progression bugs that could occur along with improving core game performance.",
+          "date": 1700050051,
+          "tags": null,
+          "feedlabel": "Community Announcements"
+        },
+        {
+          "gid": "5302486388017036004",
+          "title": "macOS Support!",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/5302486388017036004",
+          "contents": "We've added full support to SPIRITUS for macOS 13 (Ventura) and above, meaning you can now play on Windows, macOS, and Linux/SteamOS! SPIRITUS is optimized for Apple M1 (and above), but is also compatible with older Intel chips.",
+          "date": 1699984815,
+          "tags": null,
+          "feedlabel": "Community Announcements"
+        },
+        {
+          "gid": "5288974951221555212",
+          "title": "Version 1.01 Patch",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/5288974951221555212",
+          "contents": "-Albert's model is now more detailed than before, and we've updated his face graphics to be more expressive. -We've fixed a bug that could freeze the camera when opening save files under certain conditions. -We've applied compression to the Linux/SteamOS build saving 7GB of space. -We've improved the loading times of the Linux/SteamOS build.",
+          "date": 1699287073,
+          "tags": [
+            "patchnotes"
+          ],
+          "feedlabel": "Community Announcements"
+        },
+        {
+          "gid": "5288974951209661017",
+          "title": "Version 1.0 (Initial Release)",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/5288974951209661017",
+          "contents": "The 1.0 release is finally here! After over a year of development, the initial release of SPIRITUS is complete. Specifically this release changes the following; -The Intro Cinematic has been updated to be slightly shorter and includes the new voice overs of Albert and Rose. -The Lab Cinematic has been updated to include the new voice overs. -The Train Cinematic has been updated to include the new voice overs. -The Cemetery Cinematic has been updated to include the new voice overs. -Added voice overs when reading important files. -Updated ending cinematic. -Drastically improved performance between loading scenes and assets. -Game size reduced by 50% with high compression applied to also reduce memory usage. Going forward we will continously improve on the game with regular patches and bug fixes when needed. We thank you all for being part of the Early Access journey for SPIRITUS! ",
+          "date": 1699005126,
+          "tags": [
+            "patchnotes"
+          ],
+          "feedlabel": "Community Announcements"
+        }
+      ]
+    },
+    "2695850": {
+      "title": "SPIRITUS 2",
+      "path": "/title/spiritustwo/",
+      "checked_at": "2026-12-30T22:46:54.231294+00:00",
+      "items": [
+        {
+          "gid": "5395937983664248555",
+          "title": "Version 1.0.1",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/5395937983664248555",
+          "contents": "-Removed ESCAPE key forcing close of the game -Fixed being able to go out of bounds in the north part of the city. -Increased detail of 'Hugger' monsters. -Increased detail of 'Spider' monsters. -Fixed mapping of zombie dog textures. -Fixed flickering texture on crossing in City. ",
+          "date": 1701425418,
+          "tags": [
+            "patchnotes"
+          ],
+          "feedlabel": "Community Announcements"
+        }
+      ]
+    },
+    "2694460": {
+      "title": "The Quantum Conflict",
+      "path": "/title/quantumconflict/",
+      "checked_at": "2026-12-30T22:46:54.250320+00:00",
+      "items": [
+        {
+          "gid": "1790848102784726",
+          "title": "Blast into Savings! The Quantum Conflict - 20% Off for the Steam Co-Op Fest! 🚀",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1790848102784726",
+          "contents": "Attention all space explorers! 🌠 The Steam Co-Op Fest is here, and The Quantum Conflict is now 20% off! Whether you're a seasoned pilot or a new recruit to the cosmos, this is your moment to jump into thrilling space combat like never before. ✨ Perfect with Friends!: Gather your family or friends and dive into space battles together—The Quantum Conflict supports up to 8 players in local co-op or via Steam Remote Play Together. It’s a fun and exciting way to spend quality time! Here’s why The Quantum Conflict is a must-play: ✨ Dynamic Space Battles: Engage in action-packed dogfights with up to 8 players (or AI) in local co-op or via Steam Remote Play Together. 🎮 Strategic Depth: Choose your ship, harness time-bending weapons, and outmaneuver your enemies with precision. 🌌 Explore Endless Mode: See how far you can survive in the ever-changing hazards of the cosmos. 👾 Stunning Visuals: Dive into an out-of-this-world experience with photorealistic battles and pixel-themed dimensions. 📅 Sale Duration: Feb 10th - Feb 17th 🛒 Grab it Now: Save 20% and experience the game for yourself! Click here to purchase! Thank you for your support, pilots! Every wishlist, review, and battle fought mean...",
+          "date": 1739283316,
+          "tags": null,
+          "feedlabel": "Community Announcements"
+        },
+        {
+          "gid": "1784506358979783",
+          "title": "Blast into Savings! The Quantum Conflict - 60% Off for the Steam Autumn Sale! 🚀",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1784506358979783",
+          "contents": "Attention all space explorers! 🌠 The Steam Autumn Sale is here, and The Quantum Conflict is now 60% off! Whether you're a seasoned pilot or a new recruit to the cosmos, this is your moment to jump into thrilling space combat like never before. ✨ Perfect for Thanksgiving!: Gather your family or friends and dive into space battles together—The Quantum Conflict supports up to 8 players in local co-op or via Steam Remote Play Together. It’s a fun and exciting way to spend quality time during the holiday! Here’s why The Quantum Conflict is a must-play: ✨ Dynamic Space Battles: Engage in action-packed dogfights with up to 8 players (or AI) in local co-op or via Steam Remote Play Together. 🎮 Strategic Depth: Choose your ship, harness time-bending weapons, and outmaneuver your enemies with precision. 🌌 Explore Endless Mode: See how far you can survive in the ever-changing hazards of the cosmos. 👾 Stunning Visuals: Dive into an out-of-this-world experience with photorealistic battles and pixel-themed dimensions. 📅 Sale Duration: Nov 27th - Dec 4th 🛒 Grab it Now: Save 60% and experience the game for yourself! Click here to purchase! Thank you for your support, pilots! Every wishlist, review,...",
+          "date": 1732717693,
+          "tags": null,
+          "feedlabel": "Community Announcements"
+        },
+        {
+          "gid": "6211118320238497393",
+          "title": "Spooky New Halloween Maps: Phantom Pass & Dimensional Nightmare! 🎃👻",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/6211118320238497393",
+          "contents": "Greetings, Commanders! The Quantum Conflict has undergone a spooky transformation for the Halloween season! We're excited to introduce two new maps that are full of tricks, treats, and terrifying surprises: Phantom Pass and Dimensional Nightmare! 🎃 Phantom Pass: Halloween Overhaul: We've revamped Phantom Pass with creepy Halloween colors, turning the lightning clouds and barriers into chilling sights. Ghost Mechanic: Beware the ghostly apparitions! The new ghost mechanic lets you pass through obstacles, but don’t let your guard down... Spiderweb Slowdown Zones: Watch out for webs that’ll slow your movement—spooky and strategic! Spiders & Skeletons: Collide with these creepy crawlers and lose health—spiders nibble away at you, and skeletons deal a haunting half-health blow! Pumpkin Asteroids & Planets: Navigate through eerie pumpkin-themed space objects for the ultimate Halloween experience. Halloween Soundtrack: Immerse yourself with 3 brand-new Halloween tracks, eerie sound effects, and spooky background props. 👻 Dimensional Nightmare: Dimensional Chaos: This map takes the spook factor up a notch! Along with the ghost mechanic, the level features randomized visual effects that wil...",
+          "date": 1728926527,
+          "tags": null,
+          "feedlabel": "Community Announcements"
+        },
+        {
+          "gid": "6341720536511033243",
+          "title": "Small Update Now Live!",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/6341720536511033243",
+          "contents": "Hello Quantum Conflict Community! We’ve just released a small update to enhance your gameplay experience: Bug Fixes: We've resolved several bugs, including a fix for an issue where the camera would get stuck after player death while using the closer top-down camera. Localization Expansion: We've improved and expanded the localization of the game to ensure a smoother experience for players around the world. These changes are live now, so make sure to jump in and check out the improvements! As always, your feedback is invaluable. Let us know how the update feels, and enjoy your time battling it out in The Quantum Conflict. Stay tuned for more updates, and happy gaming!",
+          "date": 1726949991,
+          "tags": [
+            "patchnotes"
+          ],
+          "feedlabel": "Community Announcements"
+        },
+        {
+          "gid": "6341720536503282472",
+          "title": "🔥 50% OFF The Quantum Conflict – Limited Time! 🚀",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/6341720536503282472",
+          "contents": "Hey Quantum Conflict Community! 🚨 Now’s the perfect time to join the fight in The Quantum Conflict! 🚨 We’re running a special 50% OFF promotion from now until September 26th. For just $3.99, you’ll experience intense space battles, time-bending weapons, endless exploration, and up to 8-player mayhem! Whether you’re looking for solo mode, epic multiplayer showdowns, or wild cosmic exploration, The Quantum Conflict has you covered! 🌌💥 Don't wait—grab the game now at this unbeatable price and join the growing community of space adventurers! Your adventure awaits, captain! 🎮👾 👉 Get it now for $3.99! Offer ends soon! {STEAM_CLAN_IMAGE}/44849151/d402d9ca6f2968fc556d28c3cf79ce264e3b00bd.gif",
+          "date": 1726766270,
+          "tags": null,
+          "feedlabel": "Community Announcements"
+        },
+        {
+          "gid": "6909171012601023400",
+          "title": "Show Off Your Quantum Conflict Moments and Win Big!",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/6909171012601023400",
+          "contents": "Hello Quantum Conflict Pilots! We're excited to announce a brand-new giveaway to celebrate the latest updates and improvements to The Quantum Conflict! 🎉 How to Enter Main Entry: Capture and share your favorite in-game screenshot from The Quantum Conflict with the community. Post your screenshot on the Steam Community Hub for The Quantum Conflict. Alternative Entry Methods: Submit fan art or a creative piece related to the game or its theme. Post content to Steam Community Hub for The Quantum Conflict No purchase necessary to enter. All entries should be shared in the Steam Community Hub, and by submitting, you give us permission to use your entries for promotional purposes. This contest runs from August 16th, 2024, to August 23rd, 2024, and one lucky winner will receive a $25 Steam Gift Card! Thank you for your continued support, and we can't wait to see what you create!",
+          "date": 1723854557,
+          "tags": null,
+          "feedlabel": "Community Announcements"
+        },
+        {
+          "gid": "6909171012599116352",
+          "title": "Main Branch Update Now Live!",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/6909171012599116352",
+          "contents": "Hello Quantum Conflict Community! We’re thrilled to announce that the latest update is now officially live on the main branch. After extensive testing and refining, the Chase Cam, new weapon types, and several other improvements have been rolled out for everyone to enjoy. Here’s a quick look at what’s included: New Features: {STEAM_CLAN_IMAGE}/44849151/90ff631810aab4a373024dd0a1bbf5d513df7466.png Chase Cam: Experience the action from an all-new third-person perspective. This camera mode brings you closer to the cosmic chaos, adding a fresh layer of immersion to your gameplay. New Weapon Types: Burst Fire: Unleash a rapid volley of your ship's primary projectile in just 0.5 seconds. Perfect for those intense moments when every second counts. Spin Fire: Take down enemies from all directions! Your ship spins and fires a barrage of primary projectiles, covering a wide area with destruction. Gameplay Enhancements: New Camera Control Options: Easily toggle between camera modes directly from your keyboard or gamepad for a seamless experience. Improved Boss Mechanics: Boss encounters have been adjusted for better visibility and engagement, ensuring that each battle is as thrilling as it is...",
+          "date": 1723809365,
+          "tags": null,
+          "feedlabel": "Community Announcements"
+        },
+        {
+          "gid": "5963413728347408459",
+          "title": "Exciting Beta Branch Update Now Live!",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/5963413728347408459",
+          "contents": "Hello Quantum Conflict Community! We're excited to announce that a major update is now live on the beta branch. We've been hard at work, and your feedback has been invaluable in shaping these improvements. Here’s what you can expect: New Features: {STEAM_CLAN_IMAGE}/44849151/90ff631810aab4a373024dd0a1bbf5d513df7466.png Chase Cam: Our new third-person camera mode offers a fresh, immersive perspective on the action. Get up close and personal with your ship and the cosmic battles. While playing solo, toggle the camera mode at any time with \"C\" on keyboard or \"Y\" on gamepad. Gameplay Enhancements: Improved Boss Mechanics: Boss encounters have been refined for better visibility and engagement, especially with the new Chase Cam. Endless Mode Improvements: Various tweaks and fixes have been made to enhance your experience in Endless Mode. Lighting Adjustments: Enhanced lighting for a more visually appealing and immersive experience. Fixes and Tweaks: Performance Optimizations: Numerous tweaks to ensure smoother gameplay. Visual Updates: Improved particle effects and readability for several ships to enhance your visual experience. Bug Fixes: Addressed several issues, including camera bugs,...",
+          "date": 1722808774,
+          "tags": null,
+          "feedlabel": "Community Announcements"
+        },
+        {
+          "gid": "5963413728346597645",
+          "title": "Chase the Action with Our New Camera Mode!",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/5963413728346597645",
+          "contents": "Greetings, Pilots! We are thrilled to announce that a new, exhilarating update is on its way to The Quantum Conflict! While we’re still fine-tuning the details, we couldn’t wait to share a sneak peek of what’s coming. Introducing the Chase Cam! Prepare to experience space combat like never before with our new Chase Cam mode. This innovative camera perspective follows your ship closely, bringing you right into the heart of the action. Whether you're navigating through asteroid fields or engaging in intense dogfights, the Chase Cam offers an immersive and thrilling view. Check out the comparison between the classic camera and the new Chase Cam: {STEAM_CLAN_IMAGE}/44849151/aa980e98db89346eed720b49009bb3171c6f108b.png {STEAM_CLAN_IMAGE}/44849151/90ff631810aab4a373024dd0a1bbf5d513df7466.png We believe this new feature will enhance your solo gameplay, making every maneuver and battle feel more dynamic and immediate. It's a whole new way to experience The Quantum Conflict, and we can't wait for you to try it out. What's Next? We’re working hard to bring this update to you as soon as possible. Stay tuned for more details and the official release announcement. In the meantime, keep explorin...",
+          "date": 1722789549,
+          "tags": null,
+          "feedlabel": "Community Announcements"
+        },
+        {
+          "gid": "5969041959972561352",
+          "title": "Galactic Update: Shields, Missions, and Performance Boost!",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/5969041959972561352",
+          "contents": "🚀 Game Update: Minor Changes & Improvements! 🚀 Hello Pilots! We've just rolled out a new update with some exciting improvements and additions to enhance your gameplay experience. Check out what's new: Shield Updates: Fast Shield: Now recharges your energy faster, making it more useful in combat. Rewind Shield: No longer rewinds the ship triggering it, allowing for better tactical use. Shield Spam Prevention: Pressing the shield button will now burn at least one second of shield time to prevent very short spamming of the shield. New Missions: We've added fresh new missions to keep your adventures in the cosmos exciting! Performance Optimization: Improved game performance for smoother and more responsive gameplay. We value your feedback! Let us know how these changes affect your gameplay and if you have any suggestions for future updates. Your input helps us make The Quantum Conflict the best it can be. Happy gaming! ",
+          "date": 1721492546,
+          "tags": [
+            "patchnotes"
+          ],
+          "feedlabel": "Community Announcements"
+        },
+        {
+          "gid": "5969041959961209858",
+          "title": "Feedback Request",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/5969041959961209858",
+          "contents": "Hello Space Pilots! 🚀 We’re thrilled to see so many of you enjoying The Quantum Conflict! Your feedback has been invaluable, and we’re continually working to improve the game. We would love to hear more about your experiences. If you’re enjoying the game, please consider leaving a review on our Steam page. Your reviews help us reach more players and continue improving the game for everyone. Recent Updates: Increased Player Icons for readability Fixed bug in challenge select that prevented some challenges from running Fix for gamepad losing control of UI if the mouse is used Fixed tutorial text getting clipped on low resolutions and Steam Deck Performance increases Thank you for your support, and we can’t wait to see you in the stars! 🌌",
+          "date": 1721223485,
+          "tags": null,
+          "feedlabel": "Community Announcements"
+        },
+        {
+          "gid": "6000566704284728326",
+          "title": "Global Leaderboard",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/6000566704284728326",
+          "contents": "🚀 Exciting News, Pilots! 🚀 We are thrilled to announce that our Global Leaderboards for Endless Mode are now live on Steam Overlay! 🏆 Check out who’s leading the charge and see if you can top their scores. {STEAM_CLAN_IMAGE}/44849151/3aee5876a7540e5ed7d036681bb1e9830968f9db.png Current Top 3 Pilots: arybak89 - 100,705 GaleDagenhart - 20,090 rkstormer - 10,738 Think you have what it takes to be number one? Jump in, set a new high score, and secure your place in the stars! How to Access: Launch The Quantum Conflict. Navigate to Endless Mode. Check the leaderboards in the Steam Overlay. Let's make the competition fierce! May the best pilot win. 🌟",
+          "date": 1721154601,
+          "tags": [
+            "patchnotes"
+          ],
+          "feedlabel": "Community Announcements"
+        }
+      ]
+    },
+    "2249960": {
+      "title": "Jetpack George!",
+      "path": "/title/jetpackgeorge/",
+      "checked_at": "2026-12-30T22:46:54.348241+00:00",
+      "items": [
+        {
+          "gid": "5519792046262899952",
+          "title": "Version 2.0 Update",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/5519792046262899952",
+          "contents": "Following the release of the XBOX version of Jetpack George, we've now updated the Steam Version. New features include full controller support, updated graphics and improved performance and bug fixes. Keep on running and flying!",
+          "date": 1706534334,
+          "tags": [
+            "patchnotes"
+          ],
+          "feedlabel": "Community Announcements"
+        }
+      ]
+    }
+  }
+}

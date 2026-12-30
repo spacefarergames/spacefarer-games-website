@@ -29,3 +29,10 @@ Some historic files no longer exist at their original URLs. Galleries show avail
 ## Publishing
 
 `python build_site.py` produces the static `_site/` build, with separate entry pages for direct links and a sitemap. The GitHub Actions workflow in `.github/workflows/pages.yml` builds and deploys the site to GitHub Pages. Both a repository preview URL and `spacefarergames.com` are supported. See [DEPLOYMENT.md](DEPLOYMENT.md) for domain configuration.
+
+
+## Steam news and patches
+
+`/game-updates/` lists official Steam announcements for all 19 games, with a game selector and a patch filter. Individual game pages include their three most recent announcements. `python sync_steam_news.py` refreshes the local snapshot from Valve's official Steam News API; failed requests preserve previous game data. No binaries or media are fetched.
+
+The Pages workflow runs on GitHub-hosted runners on every main-branch push and hourly at minute 17, refreshing Steam news before building and publishing. GitHub may delay scheduled runs. Browsers check the published snapshot every five minutes while a news page is open and provide a manual refresh button. The displayed timestamp distinguishes saved news from a successful new fetch. Steam does not permit direct browser requests from this domain, so the site uses this automatically refreshed snapshot rather than a third-party proxy.

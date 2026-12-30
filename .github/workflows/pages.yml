@@ -4,6 +4,8 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+  schedule:
+    - cron: '17 * * * *'
 
 permissions:
   contents: read
@@ -12,22 +14,24 @@ permissions:
 
 jobs:
   build:
-    runs-on: self-hosted
+    runs-on: ubuntu-latest
     steps:
       - name: Check out website
         uses: actions/checkout@v6
       - name: Configure GitHub Pages
         id: pages
         uses: actions/configure-pages@v5
+      - name: Refresh official Steam news
+        run: python3 sync_steam_news.py
       - name: Build all static pages
-        run: python3 build_site.py --output _site --base-path '${{ steps.pages.outputs.base_path }}' --domain spacefarergames.com
+        run: python3 build_site.py --output _site --base-path='${{ steps.pages.outputs.base_path }}' --domain spacefarergames.com
       - name: Upload website
         uses: actions/upload-pages-artifact@v4
         with:
           path: _site
   deploy:
     needs: build
-    runs-on: self-hosted
+    runs-on: ubuntu-latest
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
