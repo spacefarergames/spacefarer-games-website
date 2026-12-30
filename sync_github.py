@@ -16,7 +16,7 @@ for endpoint,filename in [('users/spacefarergames/repos?per_page=100&sort=pushed
     except Exception:pass
 repos=json.loads((OUT/'github-repos.json').read_text(encoding='utf-8'))
 media=json.loads((OUT/'catalog-project-media.json').read_text(encoding='utf-8'))
-exclude={'jakejacksonauthor','ravensrestmassage','spacefarergames.github.io'}
+exclude={'jakejacksonauthor','ravensrestmassage','spacefarergames.github.io','spacefarer-games-website'}
 names={'RedTunic':'Red Tunic','CV64-Recomp':'Castlevania 64 HD Recomp','Rayman264RecompHD':'Rayman 2 HD Recomp','AloneInTheDarkReHaunted':'Alone in the Dark: Re-Haunted','Goemon64Remastered':'Goemon 64 Remastered','AITD4HDPCRecomp':'Alone in the Dark: The New Nightmare','AloneInTheDarkJackIsBackAgain':'Alone in the Dark 2','MischiefMakersHDRecomp':'Mischief Makers HD Recomp','EcstaticaRecompiled':'Ecstatica Recompiled','Heretic2Remastered':'Heretic II Remastered','JerseyDevilRemaster':'Jersey Devil Remaster','silent-hill-recomp-remaster':'Silent Hill Recomp / Remaster','BanjoKazooieRemaster':'Banjo-Kazooie Remaster','FITD_REHAUNTED':'Alone in the Dark: Legacy Engine','RetroEngine':'RetroEngine','pcsx2_AITD4':'PCSX2: The New Nightmare'}
 paths={'AloneInTheDarkReHaunted':'/aitdremaster/','Goemon64Remastered':'/goemon64remastered/','Heretic2Remastered':'/heretic2remastered/','JerseyDevilRemaster':'/jerseydevilremaster/','BanjoKazooieRemaster':'/banjo-kazooie-remake/','CV64-Recomp':'/castlevania-64-recomp-remaster/'}
 tools={'RetroEngine','pcsx2_AITD4','FITD_REHAUNTED','cv64','duckstation','reshade','mkxp-z','IndieBox'}
