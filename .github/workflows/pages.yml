@@ -8,34 +8,31 @@ on:
     - cron: '17 * * * *'
 
 permissions:
-  contents: read
+  contents: write
   pages: write
-  id-token: write
 
 jobs:
-  build:
+  publish:
     runs-on: ubuntu-latest
     steps:
       - name: Check out website
         uses: actions/checkout@v6
-      - name: Configure GitHub Pages
-        id: pages
-        uses: actions/configure-pages@v5
       - name: Refresh official Steam news
         run: python3 sync_steam_news.py
-      - name: Build all static pages
-        run: python3 build_site.py --output _site --base-path='${{ steps.pages.outputs.base_path }}' --domain spacefarergames.com
-      - name: Upload website
-        uses: actions/upload-pages-artifact@v4
-        with:
-          path: _site
-  deploy:
-    needs: build
-    runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    steps:
-      - name: Publish website
-        id: deployment
-        uses: actions/deploy-pages@v4
+      - name: Build static pages
+        run: python3 build_site.py --output _site --domain spacefarergames.com
+      - name: Publish prepared static branch
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git fetch origin gh-pages
+          git worktree add "$RUNNER_TEMP/spacefarer-publish" gh-pages
+          cp -a _site/. "$RUNNER_TEMP/spacefarer-publish/"
+          git -C "$RUNNER_TEMP/spacefarer-publish" add .
+          if ! git -C "$RUNNER_TEMP/spacefarer-publish" diff --cached --quiet; then
+            git -C "$RUNNER_TEMP/spacefarer-publish" commit -m "Refresh website and official Steam announcements"
+            git -C "$RUNNER_TEMP/spacefarer-publish" push origin gh-pages
+          fi
+          curl --fail-with-body --request POST --header "Authorization: Bearer $GH_TOKEN" --header "Accept: application/vnd.github+json" "https://api.github.com/repos/${{ github.repository }}/pages/builds"

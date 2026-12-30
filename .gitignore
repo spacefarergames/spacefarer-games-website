@@ -30,3 +30,5 @@ retry_project_images.py
 !.env.example
 publication-status.json
 audit-results/
+
+.publish-checkout/
