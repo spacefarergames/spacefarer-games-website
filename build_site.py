@@ -1,5 +1,5 @@
 """Build portable static pages for GitHub Pages or a custom domain. No packages required."""
-import argparse, html, json, re, shutil
+import argparse, hashlib, html, json, re, shutil
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -21,7 +21,11 @@ for source in (ROOT/'public').iterdir():
     if source.is_dir():shutil.copytree(source,target,dirs_exist_ok=True)
     else:shutil.copy2(source,target)
 
+def version(name):return hashlib.sha256((out/name).read_bytes()).hexdigest()[:12]
+app_output=out/'app.js'
+app_output.write_text(re.sub(r"from '(\./(?:showcase-pages|steam-news)\.js)'",lambda m:"from '"+m[1]+'?v='+version(m[1][2:])+"'",app_output.read_text(encoding='utf-8')),encoding='utf-8')
 source=(ROOT/'public/index.html').read_text(encoding='utf-8')
+source=re.sub(r'(href|src)="/(style\.css|showcase\.css|app\.js)"',lambda m:m[1]+'="/'+m[2]+'?v='+version(m[2])+'"',source)
 source=re.sub(r'(<meta name="spacefarer-base" content=")[^"]*',r'\g<1>'+html.escape(base or '/',quote=True),source)
 def scope(match):
     attribute,path=match.groups()
