@@ -50,3 +50,5 @@ body{font-size:17px;line-height:1.6}nav{font-size:15px;gap:28px}.nav-cta{font-si
 @media(max-width:700px){.coming-announcement{margin:0 6% 35px;padding:25px}.coming-announcement-games{grid-template-columns:1fr}.coming-announcement .section-heading{align-items:flex-start;flex-direction:column}.coming-hero{margin:12px 12px 0;padding:35px 7%;grid-template-columns:1fr;gap:25px;min-height:0}.coming-hero h1{font-size:52px}.coming-character{max-height:310px}.coming-hero p,.coming-intro p,.coming-world p,.coming-release p,.merlin-brand-preview p{font-size:17px}.coming-intro,.coming-world,.merlin-brand-preview{grid-template-columns:1fr;gap:30px}.coming-screenshots{grid-template-columns:1fr;gap:18px}.coming-feature-grid article{padding:25px}.merlin-brand-preview>img{max-height:260px}}
 
 .coming-world button{aspect-ratio:2560/1377}.coming-world button img{height:100%;object-fit:contain}
+
+.upcoming-cover:has(img[src$="box-art.png"]) img{padding:0}.upcoming-cover:has(img[src$="box-art.png"]) .game-badge{top:auto;bottom:16px}

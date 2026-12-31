@@ -1,7 +1,7 @@
 const todd='/assets/upcoming/todds-tales/';
 const merlin='/assets/upcoming/merlinborn/';
 export const upcomingGames=[
- {title:'Todd’s Tales',path:'/todds-tales/',category:'Platformer',platform:'Coming soon · Platforms to be announced',badge:'Coming soon',comingSoon:true,cover:todd+'todd.png'},
+ {title:'Todd’s Tales',path:'/todds-tales/',category:'Platformer',platform:'Coming soon · Platforms to be announced',badge:'Coming soon',comingSoon:true,cover:todd+'box-art.png'},
  {title:'Merlinborn',path:'/merlinborn/',category:'Coming soon',platform:'Coming soon · Details to be announced',badge:'Coming soon',comingSoon:true,cover:merlin+'merlinborn-logo.png'}
 ];
 export const comingSoonAnnouncementPath='/news/todds-tales-and-merlinborn-coming-soon/';
