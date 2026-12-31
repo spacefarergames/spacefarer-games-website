@@ -27,3 +27,9 @@ body{font-size:17px;line-height:1.6}nav{font-size:15px;gap:28px}.nav-cta{font-si
 @media(max-width:650px){.steam-news-grid{grid-template-columns:minmax(0,1fr)}.steam-news-card{padding:22px}.steam-news-section .section-heading{align-items:flex-start;flex-direction:column;gap:20px}.steam-news-section .filters{align-items:stretch;flex-direction:column}.steam-news-section .search{max-width:100%;width:100%}.steam-news-section .activity-toolbar{align-items:flex-start;flex-wrap:wrap}}
 
 @media(min-width:651px){.steam-news-game img{display:none}}
+
+.news-sections{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px}#steam-news>h2,#studio-news>h2{font-size:clamp(38px,4vw,62px);margin:0 0 30px}header nav{gap:24px}@media(max-width:1050px){header .nav-cta{display:none}}
+
+.support-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}.support-card{padding:28px;border:1px solid #e5cee9;border-radius:14px;display:flex;flex-direction:column;gap:16px;min-width:0;background:#fffafd}.support-card h3{font-size:23px;margin:0}.support-card p{font-size:17px;line-height:1.8;margin:0}.support-card a{overflow-wrap:anywhere;white-space:normal}.support-faqs{max-width:1100px;margin:auto}.support-faqs h2{font-size:clamp(38px,4vw,62px)}@media(max-width:850px){.support-grid{grid-template-columns:minmax(0,1fr)}}
+
+.support-studio-details{display:flex;flex-wrap:wrap;gap:24px 50px;margin-top:35px;border-top:1px solid #e5cee9;padding-top:20px;font-size:16px;line-height:1.8}.support-studio-details a{overflow-wrap:anywhere}.support-studio-details small{color:#765581}
