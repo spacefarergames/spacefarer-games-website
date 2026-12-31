@@ -1,4 +1,4 @@
-import {createUpcomingGames,upcomingGames,comingSoonAnnouncementPath} from './upcoming-games.js?v=0029d7d92c06';
+import {createUpcomingGames,upcomingGames,comingSoonAnnouncementPath} from './upcoming-games.js?v=12a66f24f2a1';
 import {createStudioNews,qualityStatement} from './studio-news.js?v=6334412400b8';
 import {createSteamNews} from './steam-news.js?v=75741fcc019b';
 import {createShowcasePages} from './showcase-pages.js?v=12d0cfd374f4';
