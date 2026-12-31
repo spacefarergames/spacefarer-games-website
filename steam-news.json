@@ -1,10 +1,10 @@
 {
-  "fetched_at": "2026-12-31T13:46:06.360469+00:00",
+  "fetched_at": "2026-12-31T14:46:11.711327+00:00",
   "games": {
     "4440400": {
       "title": "Nocto and the Ray of Light",
       "path": "/lotzo/",
-      "checked_at": "2026-12-31T13:46:05.486308+00:00",
+      "checked_at": "2026-12-31T14:46:10.203833+00:00",
       "items": [
         {
           "gid": "1847286114044494",
@@ -73,7 +73,7 @@
     "3711610": {
       "title": "Bunnimon",
       "path": "/parallax-home/",
-      "checked_at": "2026-12-31T13:46:05.504256+00:00",
+      "checked_at": "2026-12-31T14:46:10.184848+00:00",
       "items": [
         {
           "gid": "1842212951301609",
@@ -136,7 +136,7 @@
     "3241020": {
       "title": "Georgie-Yolkie Enhanced",
       "path": "/parallax-home-2/",
-      "checked_at": "2026-12-31T13:46:05.479709+00:00",
+      "checked_at": "2026-12-31T14:46:10.225600+00:00",
       "items": [
         {
           "gid": "1838407329259181",
@@ -271,7 +271,7 @@
     "3588260": {
       "title": "Georgie-Yolkie 64: The Furry Tale",
       "path": "/title/gy64furrytale/",
-      "checked_at": "2026-12-31T13:46:05.603758+00:00",
+      "checked_at": "2026-12-31T14:46:10.224086+00:00",
       "items": [
         {
           "gid": "1851729137133518",
@@ -386,7 +386,7 @@
     "2744390": {
       "title": "The Dawning Clocks of Time",
       "path": "/parallax-home-2-2/",
-      "checked_at": "2026-12-31T13:46:05.637979+00:00",
+      "checked_at": "2026-12-31T14:46:10.473294+00:00",
       "items": [
         {
           "gid": "1832065502814657",
@@ -519,7 +519,7 @@
     "3189010": {
       "title": "The Mansion of the Macabre",
       "path": "/title/the-mansion-of-macabre/",
-      "checked_at": "2026-12-31T13:46:05.593132+00:00",
+      "checked_at": "2026-12-31T14:46:10.491073+00:00",
       "items": [
         {
           "gid": "1842846814448781",
@@ -652,7 +652,7 @@
     "1981700": {
       "title": "Jacob’s Quest",
       "path": "/title/jacobsquest/",
-      "checked_at": "2026-12-31T13:46:05.582927+00:00",
+      "checked_at": "2026-12-31T14:46:10.483430+00:00",
       "items": [
         {
           "gid": "1847920302230639",
@@ -787,7 +787,7 @@
     "2448460": {
       "title": "Shimazu: The Revenge of a Samurai",
       "path": "/title/shimazu/",
-      "checked_at": "2026-12-31T13:46:05.756290+00:00",
+      "checked_at": "2026-12-31T14:46:10.598615+00:00",
       "items": [
         {
           "gid": "1803527891716517",
@@ -814,7 +814,7 @@
     "1730630": {
       "title": "The Dawning Clocks of Time: Original",
       "path": "/title/tdcotoriginal/",
-      "checked_at": "2026-12-31T13:46:05.770601+00:00",
+      "checked_at": "2026-12-31T14:46:11.044221+00:00",
       "items": [
         {
           "gid": "1847920302230598",
@@ -941,7 +941,7 @@
     "1849870": {
       "title": "amazin’ George Remastered",
       "path": "/title/amazingeorge/",
-      "checked_at": "2026-12-31T13:46:05.756290+00:00",
+      "checked_at": "2026-12-31T14:46:10.713394+00:00",
       "items": [
         {
           "gid": "4732747437214490274",
@@ -1078,7 +1078,7 @@
     "1870210": {
       "title": "amazin’ George 2",
       "path": "/title/amazingeorge2/",
-      "checked_at": "2026-12-31T13:46:05.790187+00:00",
+      "checked_at": "2026-12-31T14:46:10.888263+00:00",
       "items": [
         {
           "gid": "5218041989038548275",
@@ -1215,13 +1215,13 @@
     "2630310": {
       "title": "amazin’ Mage",
       "path": "/title/amazinmage/",
-      "checked_at": "2026-12-31T13:46:05.947219+00:00",
+      "checked_at": "2026-12-31T14:46:10.847900+00:00",
       "items": []
     },
     "1919850": {
       "title": "Edgar’s Poetical Nightmare",
       "path": "/title/edgar/",
-      "checked_at": "2026-12-31T13:46:05.904528+00:00",
+      "checked_at": "2026-12-31T14:46:11.058892+00:00",
       "items": [
         {
           "gid": "5759616966664400768",
@@ -1336,7 +1336,7 @@
     "2818020": {
       "title": "Focus Tower",
       "path": "/title/focustower/",
-      "checked_at": "2026-12-31T13:46:05.950296+00:00",
+      "checked_at": "2026-12-31T14:46:11.233032+00:00",
       "items": [
         {
           "gid": "5762993398273826227",
@@ -1354,7 +1354,7 @@
     "2333470": {
       "title": "The Puzzle Factory",
       "path": "/title/puzzle/",
-      "checked_at": "2026-12-31T13:46:05.950296+00:00",
+      "checked_at": "2026-12-31T14:46:11.567391+00:00",
       "items": [
         {
           "gid": "6438516944139567322",
@@ -1416,7 +1416,7 @@
     "2011650": {
       "title": "SPIRITUS",
       "path": "/title/spiritus/",
-      "checked_at": "2026-12-31T13:46:06.360469+00:00",
+      "checked_at": "2026-12-31T14:46:11.304863+00:00",
       "items": [
         {
           "gid": "1783238125194250",
@@ -1550,7 +1550,7 @@
     "2695850": {
       "title": "SPIRITUS 2",
       "path": "/title/spiritustwo/",
-      "checked_at": "2026-12-31T13:46:06.076106+00:00",
+      "checked_at": "2026-12-31T14:46:11.316026+00:00",
       "items": [
         {
           "gid": "5395937983664248555",
@@ -1568,7 +1568,7 @@
     "2694460": {
       "title": "The Quantum Conflict",
       "path": "/title/quantumconflict/",
-      "checked_at": "2026-12-31T13:46:06.130516+00:00",
+      "checked_at": "2026-12-31T14:46:11.711327+00:00",
       "items": [
         {
           "gid": "1790848102784726",
@@ -1689,7 +1689,7 @@
     "2249960": {
       "title": "Jetpack George!",
       "path": "/title/jetpackgeorge/",
-      "checked_at": "2026-12-31T13:46:06.112777+00:00",
+      "checked_at": "2026-12-31T14:46:11.528302+00:00",
       "items": [
         {
           "gid": "5519792046262899952",
