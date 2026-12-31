@@ -16,7 +16,7 @@ with sync_playwright() as p:
     page.wait_for_timeout(100)
     page.screenshot(path='desktop.png',full_page=True)
     page.goto('http://localhost:5173/games-landing/',wait_until='networkidle')
-    assert page.locator('.game-card').count()==19
+    assert page.locator('.game-card').count()==21
     page.get_by_role('button',name='Horror',exact=True).click()
     assert page.locator('.game-card').count()==3
     page.get_by_role('button',name='All games',exact=True).click()
@@ -49,6 +49,6 @@ with sync_playwright() as p:
     page.goto('http://localhost:5173',wait_until='networkidle')
     page.screenshot(path='mobile.png',full_page=False)
     assert not errors,errors
-    print('PASS: desktop/mobile layouts, navigation, 19-game library, filters, search, gallery, FAQs, image loading, and no JavaScript errors.')
+    print('PASS: desktop/mobile layouts, navigation, 21-game library, filters, search, gallery, FAQs, image loading, and no JavaScript errors.')
     browser.close()
 

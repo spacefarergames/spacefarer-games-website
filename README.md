@@ -36,3 +36,8 @@ Some historic files no longer exist at their original URLs. Galleries show avail
 `/game-updates/` lists official Steam announcements for all 19 games, with a game selector and a patch filter. Individual game pages include their three most recent announcements. `python sync_steam_news.py` refreshes the local snapshot from Valve's official Steam News API; failed requests preserve previous game data. No binaries or media are fetched.
 
 The Pages workflow runs on GitHub-hosted runners on every main-branch push and hourly at minute 17, refreshing Steam news before building and publishing. GitHub may delay scheduled runs. Browsers check the published snapshot every five minutes while a news page is open and provide a manual refresh button. The displayed timestamp distinguishes saved news from a successful new fetch. Steam does not permit direct browser requests from this domain, so the site uses this automatically refreshed snapshot rather than a third-party proxy.
+
+
+## Coming-soon games
+
+The collection includes 19 Steam titles and two additional coming-soon projects: Todd’s Tales and Merlinborn. Todd’s page reuses the supplied finished promotional web package, including its existing local trailer, screenshots and clearly labelled illustrated map. Merlinborn uses the project’s official logo and emblem. Release dates, platforms, store links and hardware requirements remain unannounced rather than being inferred from development files. Both projects are searchable in the games collection and have a Coming soon filter. Their announcement appears directly below the official studio statement on News.
