@@ -1,5 +1,5 @@
 import {createSteamNews} from './steam-news.js?v=21b379e91131';
-import {createShowcasePages} from './showcase-pages.js?v=06e57a012fae';
+import {createShowcasePages} from './showcase-pages.js?v=12d0cfd374f4';
 const $=(s,r=document)=>r.querySelector(s);
 const SITE_BASE=('/'+(document.querySelector('meta[name="spacefarer-base"]')?.content||'').replace(/^\/+|\/+$/g,'')).replace(/\/$/,'');
 function siteURL(path){return SITE_BASE&&path.startsWith('/')&&!path.startsWith('//')&&path!==SITE_BASE&&!path.startsWith(SITE_BASE+'/')?SITE_BASE+path:path;}
