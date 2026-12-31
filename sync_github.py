@@ -28,7 +28,7 @@ def process(repo):
     for filename in ['README.md','readme.md','README.MD']:
         try:readme=read(base+filename).decode('utf-8',errors='replace');break
         except Exception:continue
-    result['readme_url']=repo['html_url']+'/blob/'+branch+'/README.md'
+    result['readme_url']=repo['html_url']+'#readme'
     for url in re.findall(r'!\[[^\]]*\]\(<?([^\s)>]+)',readme)+re.findall(r'<img[^>]+src=[\"\']([^\"\']+)',readme,re.I):
         if url.startswith('data:') or any(x in url for x in ['shields.io','badge','github-readme-stats']):continue
         url=urljoin(base,url)
