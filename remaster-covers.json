@@ -77,10 +77,11 @@
     "generated_recomp": true
   },
   "/kingsleysadventure/": {
-    "local": "assets/remaster-covers/kingsleysadventure.png",
+    "local": "assets/remaster-covers/kingsleysadventure-hd.png",
     "source": "https://github.com/libretro-thumbnails/Sony_-_PlayStation",
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Kingsley%27s%20Adventure%20%28USA%29.png",
-    "original_game_cover": true
+    "original_game_cover": false,
+    "generated_recomp": true
   },
   "BOBRecomp": {
     "local": "assets/remaster-covers/bob-recomp.png",
