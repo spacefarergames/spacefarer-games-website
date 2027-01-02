@@ -42,10 +42,11 @@
     "generated_recomp": true
   },
   "MischiefMakersHDRecomp": {
-    "local": "assets/remaster-covers/mischiefmakershdrecomp.png",
+    "local": "assets/remaster-covers/mischiefmakershdrecomp-hd.png",
     "source": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64",
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Boxarts/Mischief%20Makers%20%28USA%29.png",
-    "original_game_cover": true
+    "original_game_cover": false,
+    "generated_recomp": true
   },
   "EcstaticaRecompiled": {
     "local": "assets/remaster-covers/ecstaticarecompiled.png",
