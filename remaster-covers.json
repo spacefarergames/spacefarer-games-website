@@ -14,10 +14,11 @@
     "generated_recomp": true
   },
   "AloneInTheDarkReHaunted": {
-    "local": "assets/remaster-covers/aloneinthedarkrehaunted.png",
+    "local": "assets/remaster-covers/aloneinthedarkrehaunted-hd.png",
     "source": "https://github.com/libretro-thumbnails/DOS",
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/DOS/master/Named_Boxarts/Alone%20in%20the%20Dark%20%281992%29.png",
-    "original_game_cover": true
+    "original_game_cover": false,
+    "generated_recomp": true
   },
   "Goemon64Remastered": {
     "local": "assets/remaster-covers/goemon64remastered.png",
