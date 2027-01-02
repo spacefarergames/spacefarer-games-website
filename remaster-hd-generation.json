@@ -3,7 +3,21 @@
   "prompt": "Faithfully enhance the supplied game cover into HD 8:5 landscape artwork, preserve the game title and characters, remove packaging sidebars and add RECOMP beneath the title.",
   "completed": [
     "assets/remaster-covers/cv64-recomp-hd.png",
-    "assets/remaster-covers/aitd4hdpcrecomp-hd.png"
+    "assets/remaster-covers/rayman264recomphd-hd.png",
+    "assets/remaster-covers/aloneinthedarkrehaunted-hd.png",
+    "assets/remaster-covers/goemon64remastered-hd.png",
+    "assets/remaster-covers/aitd4hdpcrecomp-hd.png",
+    "assets/remaster-covers/aloneinthedarkjackisbackagain-hd.png",
+    "assets/remaster-covers/mischiefmakershdrecomp-hd.png",
+    "assets/remaster-covers/ecstaticarecompiled-hd.png",
+    "assets/remaster-covers/silent-hill-recomp-remaster-hd.png",
+    "assets/remaster-covers/banjokazooieremaster-hd.png",
+    "assets/remaster-covers/chasethexpress-hd.png",
+    "assets/remaster-covers/kingsleysadventure-hd.png",
+    "assets/remaster-covers/bob-recomp.png"
   ],
-  "remaining": "Existing covers retained with code-native RECOMP subtitle overlays to avoid further image-generation usage."
+  "remaining": "None in the requested existing-cover enhancement batch. Red Tunic excluded from website.",
+  "excluded": [
+    "RedTunic"
+  ]
 }
