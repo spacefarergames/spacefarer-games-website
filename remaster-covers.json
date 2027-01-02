@@ -56,10 +56,11 @@
     "generated_recomp": true
   },
   "silent-hill-recomp-remaster": {
-    "local": "assets/remaster-covers/silent-hill-recomp-remaster.png",
+    "local": "assets/remaster-covers/silent-hill-recomp-remaster-hd.png",
     "source": "https://github.com/libretro-thumbnails/Sony_-_PlayStation",
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Silent%20Hill%20%28USA%29.png",
-    "original_game_cover": true
+    "original_game_cover": false,
+    "generated_recomp": true
   },
   "BanjoKazooieRemaster": {
     "local": "assets/remaster-covers/banjokazooieremaster.png",
