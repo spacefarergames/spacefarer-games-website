@@ -56,3 +56,5 @@ body{font-size:17px;line-height:1.6}nav{font-size:15px;gap:28px}.nav-cta{font-si
 .remaster-cover:has(img[src*="/remaster-covers/"]){background:#271437}.remaster-cover img[src*="/remaster-covers/"]{object-fit:cover;width:100%;height:100%}
 
 .remaster-cover{aspect-ratio:8/5;width:100%;height:auto}.remaster-cover img{width:100%;height:100%;object-fit:cover}
+
+.recomp-art-subtitle{position:absolute;bottom:0;left:0;right:0;padding:20px 65px 16px 20px;background:linear-gradient(transparent,#190b2bef);color:#fff4de;font-family:"Barlow Condensed",Impact,sans-serif;font-size:clamp(24px,2.8vw,40px);font-weight:700;letter-spacing:4px;text-shadow:0 2px 5px #000;pointer-events:none}.remaster-cover:has(.recomp-art-subtitle) .game-arrow{z-index:2}
