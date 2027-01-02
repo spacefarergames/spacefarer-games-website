@@ -49,10 +49,11 @@
     "generated_recomp": true
   },
   "EcstaticaRecompiled": {
-    "local": "assets/remaster-covers/ecstaticarecompiled.png",
+    "local": "assets/remaster-covers/ecstaticarecompiled-hd.png",
     "source": "https://github.com/libretro-thumbnails/DOS",
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/DOS/master/Named_Boxarts/Ecstatica%20%281994%29.png",
-    "original_game_cover": true
+    "original_game_cover": false,
+    "generated_recomp": true
   },
   "silent-hill-recomp-remaster": {
     "local": "assets/remaster-covers/silent-hill-recomp-remaster.png",
