@@ -7,10 +7,11 @@
     "generated_recomp": true
   },
   "Rayman264RecompHD": {
-    "local": "assets/remaster-covers/rayman264recomphd.png",
+    "local": "assets/remaster-covers/rayman264recomphd-hd.png",
     "source": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64",
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Boxarts/Rayman%202%20-%20The%20Great%20Escape%20%28USA%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.png",
-    "original_game_cover": true
+    "original_game_cover": false,
+    "generated_recomp": true
   },
   "RedTunic": {
     "local": "assets/remaster-covers/redtunic.png",
