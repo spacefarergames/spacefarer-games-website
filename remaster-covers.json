@@ -21,10 +21,11 @@
     "generated_recomp": true
   },
   "Goemon64Remastered": {
-    "local": "assets/remaster-covers/goemon64remastered.png",
+    "local": "assets/remaster-covers/goemon64remastered-hd.png",
     "source": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64",
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Boxarts/Mystical%20Ninja%20Starring%20Goemon%20%28USA%29.png",
-    "original_game_cover": true
+    "original_game_cover": false,
+    "generated_recomp": true
   },
   "AITD4HDPCRecomp": {
     "local": "assets/remaster-covers/aitd4hdpcrecomp-hd.png",
