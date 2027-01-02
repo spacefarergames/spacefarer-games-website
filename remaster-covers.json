@@ -63,10 +63,11 @@
     "generated_recomp": true
   },
   "BanjoKazooieRemaster": {
-    "local": "assets/remaster-covers/banjokazooieremaster.png",
+    "local": "assets/remaster-covers/banjokazooieremaster-hd.png",
     "source": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64",
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Boxarts/Banjo-Kazooie%20%28USA%29.png",
-    "original_game_cover": true
+    "original_game_cover": false,
+    "generated_recomp": true
   },
   "/chasethexpress/": {
     "local": "assets/remaster-covers/chasethexpress.png",
