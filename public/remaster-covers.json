@@ -35,10 +35,11 @@
     "generated_recomp": true
   },
   "AloneInTheDarkJackIsBackAgain": {
-    "local": "assets/remaster-covers/aloneinthedarkjackisbackagain.png",
+    "local": "assets/remaster-covers/aloneinthedarkjackisbackagain-hd.png",
     "source": "https://github.com/libretro-thumbnails/DOS",
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/DOS/master/Named_Boxarts/Alone%20in%20the%20Dark%202%20%281993%29.png",
-    "original_game_cover": true
+    "original_game_cover": false,
+    "generated_recomp": true
   },
   "MischiefMakersHDRecomp": {
     "local": "assets/remaster-covers/mischiefmakershdrecomp.png",
