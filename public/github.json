@@ -3,6 +3,280 @@
   "fetched_at": "2026-12-30T14:26:09.361567+00:00",
   "projects": [
     {
+      "name": "BOBRecomp",
+      "description": "Enhanced Windows recompilation port of B.O.B., built with a ROM-driven 65816 source recompiler and native SNES runtime.",
+      "html_url": "https://github.com/spacefarergames/BOBRecomp",
+      "pushed_at": "2027-01-02T18:20:33Z",
+      "updated_at": "2027-01-02T12:05:41Z",
+      "stargazers_count": 0,
+      "default_branch": "main",
+      "fork": false,
+      "archived": false,
+      "language": "C",
+      "title": "B.O.B. Recomp",
+      "path": "/retro/bobrecomp/",
+      "category": "Remasters",
+      "readme_url": "https://github.com/spacefarergames/BOBRecomp#readme",
+      "source_images": [
+        "https://raw.githubusercontent.com/spacefarergames/BOBRecomp/main/docs/bob-recomp-banner.jpg",
+        "https://raw.githubusercontent.com/spacefarergames/BOBRecomp/main/docs/bob-recomp-screenshot-1.0.1.png"
+      ],
+      "blocks": [
+        {
+          "tag": "h2",
+          "text": "B.O.B. Recomp"
+        },
+        {
+          "tag": "p",
+          "text": "An enhanced Windows recompilation port of B.O.B., combining a native desktop runtime with a ROM-driven 65816 static recompiler. This repository contains the C runtime, build tools, documentation, and project artwork. It does not contain a ROM, recovered game-source checkout, or ROM-generated C blocks. Use only a ROM you are legally entitled to use."
+        },
+        {
+          "tag": "h2",
+          "text": "Project and source port"
+        },
+        {
+          "tag": "p",
+          "text": "This source recomp port combines a native SNES machine runtime with a local, ROM-driven code translation pipeline; it is not a distribution of the original game source or ROM."
+        },
+        {
+          "tag": "p",
+          "text": "- ROM-to-native-code pipeline: snesrecomp.mjs analyzes a user-supplied U.S. B.O.B. ROM, discovers executable 65816 code, and emits optimized C functions for translated blocks. The build registers those generated functions and dispatches to them when execution reaches a translated address."
+        },
+        {
+          "tag": "p",
+          "text": "- Interpreter fallback and iterative coverage: any instruction path without a generated native block continues through the runtime interpreter. The runtime records missed entry points; tools/recompile-bob.ps1 can merge those observations and regenerate blocks locally. Native coverage is specific to the ROM and traces collected by each builder, rather than a fixed coverage claim for every copy."
+        },
+        {
+          "tag": "p",
+          "text": "- SNES runtime: the C runtime models the 65816 CPU, PPU video output, APU/audio, controller input, cartridge mapping, DMA/HDMA, and the supported enhancement chips included in the project (Cx4, DSP-1/2/4, OBC1, SA-1, S-DD1, ST010, and Super FX). The frontend handles frame presentation, audio, save states, window events, and input mapping."
+        },
+        {
+          "tag": "p",
+          "text": "- B.O.B.-specific integration: stage/world sequences and the 50 selectable campaign entries are mapped from source-referenced data. The stage tool only stages the selected password while the original password-entry screen is active; the original game's password validation and level-loading path remains responsible for entering the level."
+        },
+        {
+          "tag": "p",
+          "text": "- Local-data boundary: the repository intentionally omits the ROM, recovered assembly checkout, and generated native game-code blocks. Each user supplies their own ROM and generates local blocks before building. Do not publish ROMs or generated blocks unless you have the rights to redistribute them."
+        },
+        {
+          "tag": "h2",
+          "text": "Screenshot"
+        },
+        {
+          "tag": "p",
+          "text": "*Windows runtime screenshot for release 1.0.1.*"
+        },
+        {
+          "tag": "h2",
+          "text": "Features and quality-of-life additions"
+        },
+        {
+          "tag": "h2",
+          "text": "Runtime, timing, and input"
+        },
+        {
+          "tag": "p",
+          "text": "- Native recompilation with fallback: translated 65816 blocks execute as optimized C; uncompiled paths remain playable through the interpreter and can be added to a later local recompile."
+        },
+        {
+          "tag": "p",
+          "text": "- 60 Hz NTSC pacing target: one emulated frame is advanced per presentation tick, with VSync enabled by default. This preserves the game's frame cadence, but does not guarantee 60 FPS on every PC, display, driver, or renderer."
+        },
+        {
+          "tag": "p",
+          "text": "- CPU/GPU use: Release builds enable compiler optimization and link-time optimization when supported, and use OpenMP for CPU-side parallel work. OpenGL and accelerated SDL rendering are used when available; the renderer falls back when a requested backend cannot be created. The Gray Matter overlay is composed in the OpenGL shader when that renderer is active. The optional mini-map rebuilds terrain at up to 30 Hz rather than every presentation frame, and interpreter-miss reports are rewritten only when new entries are recorded."
+        },
+        {
+          "tag": "p",
+          "text": "- Keyboard and controller support: remap keys for the 12 SNES buttons or for B.O.B.'s source action names. Xbox/PlayStation controllers, D-pad and left-stick menu navigation, eight-direction digital stick mapping, and the Select+Start menu chord are supported."
+        },
+        {
+          "tag": "p",
+          "text": "- Save and recovery: F2/F3 save and load slot 1; automatic continue-state saving/loading is also available."
+        },
+        {
+          "tag": "h2",
+          "text": "Menus and game flow"
+        },
+        {
+          "tag": "p",
+          "text": "- F1 settings: B.O.B.-specific display, control, cheat, and stage-selection pages, animated transitions, a remaster cursor, and an introductory F1 prompt. Michroma headings and Rubik interface text are embedded for Windows; these desktop fonts do not replace the game's native HUD or dialogue."
+        },
+        {
+          "tag": "p",
+          "text": "- Password-screen stage selection: the password screen explains that F1 opens a stage selector if a password is forgotten. F1 routes directly to the selector; after a selection the menu closes, the game populates its normal password state, and Start is simulated so the original validation runs. Once the world map finishes fading in, the selected level starts without another press."
+        },
+        {
+          "tag": "p",
+          "text": "- Fifty campaign entries: source-mapped stage names, world order, and passwords are offered through the native password UI. Selecting a stage does not directly patch the current world, bypass the game's validator, or rewrite unrelated progression state."
+        },
+        {
+          "tag": "p",
+          "text": "- Optional cheats: 31 Pro Action Replay codes can be toggled individually and are off by default. The list is cross-referenced with Almar's B.O.B. guide."
+        },
+        {
+          "tag": "h2",
+          "text": "Display, HUD, and presentation"
+        },
+        {
+          "tag": "p",
+          "text": "- Resolution-aware rendering: resizable window and fullscreen modes, 720p/1080p/4K window presets, smooth output filtering by default, optional nearest-neighbor pixel scaling (F6), and VSync. Text and menu layout scale with the output; font cleanup addresses stray specks, clipped glyph edges, and uneven alignment."
+        },
+        {
+          "tag": "p",
+          "text": "- Optional image treatment: scanlines, vignette, color grading, smooth HD texture sampling (on by default), the OpenGL-only single-pass ScaleFX-AA Fast-inspired edge-directed filter, foreground sprite/weapon bloom, and user-created HD texture replacements. The filter affects the game image only; the HUD, menus, and text are composited afterward and stay crisp. This fast built-in filter is not the full multi-pass Libretro preset; it is off by default and adds a small GPU cost when enabled. See Libretro's ScaleFX shader for the full reference. The display reset returns to the original presentation."
+        },
+        {
+          "tag": "p",
+          "text": "- Sci-fi gameplay HUD: enabled by default, an opaque bottom panel presents live score, weapon/ammo, ability count, armor, and lives read from game memory. The score counter is also shown in its original top-screen area, and a stable MM:SS timer follows emulated gameplay frames. The selected weapon animates gently; its locator and selection frame remain legible. A pulsing bottom-right map icon shows the Tab/Select toggle hint. The mini-map zooms in and smoothly tracks B.O.B. across the full collision map, with inverted terrain colors, translucent open paths, and enemy/item markers. A separate world-map card uses friendly campaign location names and is hidden during active levels. Toggle the overlay from F1."
+        },
+        {
+          "tag": "p",
+          "text": "- Original game art preserved: the original SNES tile-based HUD and dialogue remain part of the game render; the desktop UI does not replace them. The redesigned HUD is an optional presentation layer."
+        },
+        {
+          "tag": "p",
+          "text": "- Title and world maps: deterministic procedural stars add layered leftward parallax, twinkle, occasional glints, and shooting stars while preserving foreground sprites and staying out of active stages."
+        },
+        {
+          "tag": "p",
+          "text": "- Borg Spaceport ambience: subtle procedural dust motes drift behind foreground sprites in the two identified Spaceport interiors and are disabled elsewhere."
+        },
+        {
+          "tag": "p",
+          "text": "- Startup art: the embedded B.O.B. splash is followed by a centered \"Spacefarer Retro Remasters Presents\" card with a moving starfield while ROM boot continues. The transparent HD Gray Matter artwork is aligned to the original logo and follows its detected fade. The embedded animated HD title-idle artwork begins fading in as soon as Gray Matter disappears, with the animated starfield layered over it. GIF frame catch-up coalesces texture uploads to avoid redundant work. The artwork fades away when credits would begin, and uses a black backing during its fade-in and fade-out so the native title cannot show through, including on subsequent title returns; the blackout remains through intermediate title-state frames until the intro starts. Any controller input during the replacement or its transition skips directly to the native New Game/Continue setup, bypassing the credits and Dad intro; unrelated input is suppressed until the menu opens. Confirming New Game or a valid password follows the native transition, preserving the world-map landing and walk animation before the first level starts without another press. It fades back in at intro completion and again when the attract sequence returns to the title, looping until the player opens New Game/Continue; a later game-over/title return can re-arm the artwork. At the U.S. ROM's verified title-credit entry, the runtime jumps directly into the original Dad intro instead of simulating the credits; audio remains at normal emulation speed and the window stays responsive. The replacement startup art is an independent attribution choice made for legal clarity: it credits Gray Matter as the original developer without implying EA sponsorship or claiming current ownership of the B.O.B. IP. The black transition shows an accelerated starfield and the message \"BOB GETS A TELLING OFF FROM DAD...\"."
+        },
+        {
+          "tag": "h2",
+          "text": "Graphics extraction and replacement workflow"
+        },
+        {
+          "tag": "p",
+          "text": "exports supported decompressed ROM tiles, ROM-offset filenames, indexed previews, and a manifest."
+        },
+        {
+          "tag": "p",
+          "text": "[frames] emulates the requested frames and exports full-color background/object VRAM atlases. Set SNESRS_INPUT (for example 0:0,120:1000,121:0) to script controller input before capture; press F8 during gameplay for a live capture."
+        },
+        {
+          "tag": "p",
+          "text": "- Capture different scenes to separate folders to include graphics loaded later. Atlas sheets preserve tile order and palette variants; they are not assembled character poses. The ROM has no supported sprite-resource pointer table for assigning actor names to every sprite. No HD replacement pack is bundled; users can create their own replacements."
+        },
+        {
+          "tag": "h2",
+          "text": "Run a locally built copy"
+        },
+        {
+          "tag": "p",
+          "text": "You need your own legally obtained U.S. B.O.B. ROM (B.O.B. (USA).sfc, 1,048,576 bytes, CRC32 4F593C46). The ROM is not distributed here. Place it beside the executable as game.sfc, or pass its full path when launching."
+        },
+        {
+          "tag": "p",
+          "text": "See CONTROLS.md for defaults and shortcuts. F1 opens the settings menu; F8 exports live VRAM atlases while in gameplay. To make a scripted snapshot from the command line, run BOB_Recompiled.exe --dump-vram-graphics .\\texture_dump\\scene_01 .\\game.sfc 600; use SNESRS_INPUT to drive the game before capture. Atlas filenames such as bg_4bpp_p0.png and obj_4bpp_p0.png match the runtime replacement loader."
+        },
+        {
+          "tag": "h2",
+          "text": "RecompLauncher setup"
+        },
+        {
+          "tag": "p",
+          "text": "The included recomplauncher.json asks for a legally obtained U.S. ROM (.sfc or .smc) and declares the supported 1 MiB dump and CRC32 so RecompLauncher can validate it before setup. Setup copies the selected ROM into the launcher's data folder as game.sfc and creates a default remaster.cfg there only when one does not already exist. The selected original file is left untouched; no ROM is bundled. Starting from RecompLauncher uses that data folder for the ROM, settings, and saves. The same setup can be invoked directly with BOB_Recompiled.exe --prepare --game"
+        },
+        {
+          "tag": "h2",
+          "text": "Build from source (Windows)"
+        },
+        {
+          "tag": "p",
+          "text": "Requirements: Visual Studio 2022 or newer with the Desktop development with C++ workload, CMake 3.22+, Node.js, Git, and vcpkg with sdl2:x64-windows installed. First place your own ROM at game.sfc, then generate the local recompiled blocks and build:"
+        },
+        {
+          "tag": "p",
+          "text": "To expand native coverage, play the game and collect snesrs_misses.txt, then run .\\tools\\recompile-bob.ps1 -RomPath .\\game.sfc -RuntimeMissesPath .\\snesrs_misses.txt. The helper merges newly observed interpreter entry points and regenerates the C blocks from the local ROM. Do not commit the generated gen directory or the ROM."
+        },
+        {
+          "tag": "h2",
+          "text": "Controls at a glance"
+        },
+        {
+          "tag": "h2",
+          "text": "Licensing and game data"
+        },
+        {
+          "tag": "p",
+          "text": "This source project includes Snes9x-derived components subject to the included non-commercial license. Read LICENSE, LICENSE-NONCOMMERCIAL.md, LICENSE-Snes9x.txt, and NOTICES.md before redistribution; commercial use is not permitted under the included Snes9x terms. The B.O.B. name, game, ROM, and original game content belong to their respective rights holders. The source repository does not include a ROM or generated native blocks; Windows release packages contain the runtime executable but no ROM. Use only game data you are legally entitled to use."
+        },
+        {
+          "tag": "h2",
+          "text": "Requirements and compatibility"
+        },
+        {
+          "tag": "p",
+          "text": "Windows x64. Supply your own legally obtained U.S. B.O.B. SNES ROM as game.sfc; the ROM is not included. See the setup guide for release instructions. A complete minimum hardware specification has not been published."
+        }
+      ],
+      "commits": [
+        {
+          "title": "Refresh GitHub screenshot asset URL",
+          "url": "https://github.com/spacefarergames/BOBRecomp/commit/278f265233c63d5b0380840ff52af91993ceb5c0",
+          "date": "2027-01-02T18:20:31Z",
+          "sha": "278f265233c63d5b0380840ff52af91993ceb5c0"
+        },
+        {
+          "title": "Release B.O.B. Recomp 1.0.1",
+          "url": "https://github.com/spacefarergames/BOBRecomp/commit/23bc3a4859e90e8bbcee46dc7d2e2548a3d1856a",
+          "date": "2027-01-02T18:18:39Z",
+          "sha": "23bc3a4859e90e8bbcee46dc7d2e2548a3d1856a"
+        },
+        {
+          "title": "Keep ScaleFX off desktop UI layers",
+          "url": "https://github.com/spacefarergames/BOBRecomp/commit/a32579359850fd8db0a6b3a19b35799c8fb77c94",
+          "date": "2027-01-02T12:31:19Z",
+          "sha": "a32579359850fd8db0a6b3a19b35799c8fb77c94"
+        }
+      ],
+      "releases": [
+        {
+          "title": "B.O.B. Recomp 1.0.1",
+          "tag": "v1.0.1",
+          "url": "https://github.com/spacefarergames/BOBRecomp/releases/tag/v1.0.1",
+          "date": "2027-01-02T18:19:23Z",
+          "body": "## B.O.B. Recomp 1.0.1\n\nThis release packages the enhanced source recompilation port for Windows x64. It does not include a standalone ROM or generated `gen` directory. Supply a legally obtained supported U.S. ROM through RecompLauncher.\n\n### Highlights\n- Fixed title and startup transitions: skipping startup art opens the native New Game/Continue flow, confirmations use the game's native transitions, and the world-map landing and walk animation are preserved without an extra confirmation press.\n- Synchronized the New Game/Continue HUD fade with the screen transition so the original menu graphics do not show through; title art and menu overlays no longer reappear over password, gameplay, or normal level/game-over transitions.\n- Stabilized Dad-intro skipping, password confirmation, level progression, and game-over return behavior to avoid corrupt graphics, stuck menus, and loops back to New Game/Continue.\n- Improved RecompLauncher ROM setup: the package creates default settings in the launcher data folder only when missing, keeps existing settings, and starts from the prepared data folder.\n- Reduced recurring work in the optional mini-map (terrain refresh capped at 30 Hz) and interpreter-miss reporting (only rewritten when new misses occur). These are targeted code-path optimizations; performance varies by hardware and configuration.\n- Updated the README and replaced the project screenshot.\n\n### Setup\nSelect your own supported 1 MiB U.S. ROM in RecompLauncher. The launcher validates the dump, copies it into its managed data folder, creates settings if needed, and launches the game. The package includes the RecompLauncher manifest and required runtime files.\n\n### Windows x64 asset\n`BOBRecompiled-Windows-x64.zip`  \nSHA-256: `08A007FED778FF286BBCE8851CF9F26CABBF20EB060BA88B20270FA1C5ED03FD`",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "BOBRecompiled-Windows-x64.zip",
+              "url": "https://github.com/spacefarergames/BOBRecomp/releases/download/v1.0.1/BOBRecompiled-Windows-x64.zip",
+              "size": 9594010,
+              "content_type": "application/zip"
+            }
+          ]
+        },
+        {
+          "title": "B.O.B. Recomp v1.0.0 - Windows x64 (Updated)",
+          "tag": "v1.0.0",
+          "url": "https://github.com/spacefarergames/BOBRecomp/releases/tag/v1.0.0",
+          "date": "2027-01-02T12:04:12Z",
+          "body": "Replacement Windows x64 build for v1.0.0 of this enhanced B.O.B. source recomp port. Fixes the Gray Matter overlay so it is removed after fading out and cannot reappear during gameplay; enables smooth HD texture sampling by default; and keeps the sci-fi gameplay HUD enabled by default. Adds an optional, saved ScaleFX-AA Fast-inspired edge-directed filter in F1 > Graphics. The filter applies to the game image only; the desktop HUD, menus, and text are composited afterward and remain crisp. It requires OpenGL 3.3, is off by default, and is a lightweight single-pass alternative rather than the full multi-pass Libretro preset. Download and extract BOBRecompiled-Windows-x64.zip, then follow the included README.md. The game ROM is not included; provide your own legally obtained ROM. This project includes non-commercial Snes9x-derived components; review the included license and notices before use or redistribution.",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "BOBRecompiled-Windows-x64.zip",
+              "url": "https://github.com/spacefarergames/BOBRecomp/releases/download/v1.0.0/BOBRecompiled-Windows-x64.zip",
+              "size": 5570471,
+              "content_type": "application/zip"
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "url": "https://raw.githubusercontent.com/spacefarergames/BOBRecomp/main/docs/bob-recomp-screenshot-1.0.1.png",
+          "local": "assets/remaster-covers/bob-recomp-screenshot.png"
+        }
+      ]
+    },
+    {
       "name": "PockyRocky2Recomp",
       "description": "A native C recompilation of Pocky & Rocky 2 with SDL2, OpenGL, and RecompLauncher setup.",
       "html_url": "https://github.com/spacefarergames/PockyRocky2Recomp",
@@ -14916,6 +15190,7 @@
     "https://spacefarergames.github.io/RedTunic/assets/hyrule-card.svg": "assets/github-01b91a565da1eae5.svg",
     "https://spacefarergames.github.io/RedTunic/assets/red-tunic.png": "assets/github-05c01144cb7de554.png",
     "https://u93e46.n3cdn1.secureserver.net/wp-content/uploads/2024/01/IndieBoxBlurb-1024x381.png": null,
-    "https://u93e46.n3cdn1.secureserver.net/wp-content/uploads/2024/01/designnew.png": null
+    "https://u93e46.n3cdn1.secureserver.net/wp-content/uploads/2024/01/designnew.png": null,
+    "https://raw.githubusercontent.com/spacefarergames/BOBRecomp/main/docs/bob-recomp-screenshot-1.0.1.png": "assets/remaster-covers/bob-recomp-screenshot.png"
   }
 }
