@@ -70,10 +70,11 @@
     "generated_recomp": true
   },
   "/chasethexpress/": {
-    "local": "assets/remaster-covers/chasethexpress.png",
+    "local": "assets/remaster-covers/chasethexpress-hd.png",
     "source": "https://github.com/libretro-thumbnails/Sony_-_PlayStation",
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Chase%20the%20Express%20%28Europe%29%20%28Disc%201%29.png",
-    "original_game_cover": true
+    "original_game_cover": false,
+    "generated_recomp": true
   },
   "/kingsleysadventure/": {
     "local": "assets/remaster-covers/kingsleysadventure.png",
