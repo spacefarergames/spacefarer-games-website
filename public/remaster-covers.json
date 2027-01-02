@@ -13,13 +13,6 @@
     "original_game_cover": false,
     "generated_recomp": true
   },
-  "RedTunic": {
-    "local": "assets/remaster-covers/redtunic-hd.png",
-    "source": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64",
-    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Boxarts/Legend%20of%20Zelda%2C%20The%20-%20Ocarina%20of%20Time%20%28USA%29.png",
-    "original_game_cover": false,
-    "generated_recomp": true
-  },
   "AloneInTheDarkReHaunted": {
     "local": "assets/remaster-covers/aloneinthedarkrehaunted.png",
     "source": "https://github.com/libretro-thumbnails/DOS",
