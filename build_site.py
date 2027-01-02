@@ -24,6 +24,7 @@ for source in (ROOT/'public').iterdir():
 def version(name):return hashlib.sha256((out/name).read_bytes()).hexdigest()[:12]
 app_output=out/'app.js'
 app_output.write_text(re.sub(r"from '(\./(?:showcase-pages|steam-news|studio-news|upcoming-games)\.js)'",lambda m:"from '"+m[1]+'?v='+version(m[1][2:])+"'",app_output.read_text(encoding='utf-8')),encoding='utf-8')
+app_output.write_text(re.sub(r"read\('(/[^']+\.json)'",lambda m:"read('"+m[1]+'?v='+version(m[1][1:])+"'",app_output.read_text(encoding='utf-8')),encoding='utf-8')
 source=(ROOT/'public/index.html').read_text(encoding='utf-8')
 source=re.sub(r'(href|src)="/(style\.css|showcase\.css|app\.js)"',lambda m:m[1]+'="/'+m[2]+'?v='+version(m[2])+'"',source)
 source=re.sub(r'(<meta name="spacefarer-base" content=")[^"]*',r'\g<1>'+html.escape(base or '/',quote=True),source)
