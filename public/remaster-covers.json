@@ -1,9 +1,10 @@
 {
   "CV64-Recomp": {
-    "local": "assets/remaster-covers/cv64-recomp.png",
+    "local": "assets/remaster-covers/cv64-recomp-hd.png",
     "source": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64",
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Boxarts/Castlevania%20%28USA%29.png",
-    "original_game_cover": true
+    "original_game_cover": false,
+    "generated_recomp": true
   },
   "Rayman264RecompHD": {
     "local": "assets/remaster-covers/rayman264recomphd.png",
@@ -30,10 +31,11 @@
     "original_game_cover": true
   },
   "AITD4HDPCRecomp": {
-    "local": "assets/remaster-covers/aitd4hdpcrecomp.png",
+    "local": "assets/remaster-covers/aitd4hdpcrecomp-hd.png",
     "source": "https://github.com/libretro-thumbnails/Sony_-_PlayStation",
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Alone%20in%20the%20Dark%20-%20The%20New%20Nightmare%20%28USA%29%20%28Disc%201%29.png",
-    "original_game_cover": true
+    "original_game_cover": false,
+    "generated_recomp": true
   },
   "AloneInTheDarkJackIsBackAgain": {
     "local": "assets/remaster-covers/aloneinthedarkjackisbackagain.png",
