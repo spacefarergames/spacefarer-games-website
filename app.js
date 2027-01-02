@@ -46,7 +46,7 @@ const hero=g=>art[g.id]?.hero?.local?'/'+art[g.id].hero.local:g.images?.[1]?offi
 const catalogGames=()=>[...upcomingGames,...games];
 const projects=()=>[...github.projects,...legacy];
 const projectImages=p=>[...new Set([...(p.images||[]).map(i=>'/'+i.local),...(extraMedia[p.name]||[]).map(u=>'/'+u),...oldImages(page(p.path))])];
-const projectCover=p=>p.name==='JerseyDevilRemaster'?official('jersey-art.png'):projectImages(p)[0];
+const projectCover=p=>p.name==='PockyRocky2Recomp'?official('pocky-rocky-2-preview.png'):p.name==='JerseyDevilRemaster'?official('jersey-art.png'):projectImages(p)[0];
 function card(g,i){return `<a href="${g.path}" class="game-card reveal"><div class="game-cover ${g.comingSoon?'upcoming-cover':''}">${image(cover(g),g.title+(g.comingSoon?' official project artwork':' official Steam box art'))}<span class="game-badge">${g.badge}</span><span class="game-arrow">↗</span></div><div class="game-info"><div><h3>${esc(g.title)}</h3><p>${esc(g.platform)}</p></div><span>${String(i+1).padStart(2,'0')}</span></div></a>`;}
 function projectCard(p){const u=projectCover(p);return `<a href="${esc(p.path)}" class="remaster-card reveal"><div class="remaster-cover">${u?image(u,p.title+' project artwork'):`<div class="project-type-art"><span>SPACEFARER</span><strong>${esc(p.title)}</strong><small>${esc(p.category)}</small></div>`}<span class="game-arrow">↗</span></div><div class="remaster-card-copy"><small>${esc(p.category)}${p.archived?' · Archived repository':''}</small><h3>${esc(p.title)}</h3><p>${esc(p.description||'Discover this Spacefarer project, its artwork and development history.')}</p>${p.pushed_at?`<span class="project-date">Updated ${date(p.pushed_at)}</span>`:''}</div></a>`;}
 function updates(repo){
