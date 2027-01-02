@@ -53,4 +53,6 @@ body{font-size:17px;line-height:1.6}nav{font-size:15px;gap:28px}.nav-cta{font-si
 
 .upcoming-cover:has(img[src$="box-art.png"]) img{padding:0}.upcoming-cover:has(img[src$="box-art.png"]) .game-badge{top:auto;bottom:16px}
 
-.remaster-cover:has(img[src*="/remaster-covers/"]){background:#271437;aspect-ratio:3/4}.remaster-cover img[src*="/remaster-covers/"]{object-fit:contain;width:100%;height:100%}
+.remaster-cover:has(img[src*="/remaster-covers/"]){background:#271437}.remaster-cover img[src*="/remaster-covers/"]{object-fit:cover;width:100%;height:100%}
+
+.remaster-cover{aspect-ratio:8/5;width:100%;height:auto}.remaster-cover img{width:100%;height:100%;object-fit:cover}
